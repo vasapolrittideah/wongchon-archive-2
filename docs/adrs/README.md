@@ -1,0 +1,39 @@
+# Architecture Decision Records
+
+An ADR (Architecture Decision Record) captures one decision: what was chosen, what else was considered, and why. Here it covers any decision that later work depends on, including process and tooling, not only architecture.
+
+## Format
+
+Name the file `NNNN-short-title.md`. Numbers are consecutive and never reused.
+
+```markdown
+# NNNN: Short title
+
+Status: Accepted
+
+## Context
+## Considered options
+## Decision
+## Consequences
+```
+
+`Status` is one of:
+
+- `Proposed`: waiting for the project owner
+- `Accepted`: in force
+- `Superseded by [NNNN](NNNN-short-title.md)`: replaced
+
+## Changing a decision
+
+Do not rewrite an accepted ADR. Write a new one, then change only the status of the old one to point to it.
+
+## Index
+
+| ADR | Decision |
+|---|---|
+| [0001](0001-build-a-claude-code-plugin.md) | Build Wongchon as a Claude Code plugin |
+| [0002](0002-support-github-only.md) | Support GitHub only |
+| [0003](0003-keep-the-plugin-in-a-subfolder.md) | Keep the plugin in a subfolder |
+| [0004](0004-keep-conventions-at-the-plugin-root.md) | Keep conventions in one flat folder at the plugin root |
+| [0005](0005-write-the-repository-in-english.md) | Write the repository in English |
+| [0006](0006-record-decisions-as-adrs.md) | Record decisions as ADRs |
