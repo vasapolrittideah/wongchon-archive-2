@@ -57,7 +57,7 @@ claude plugin validate --strict plugins/wongchon
 Test the scripts after a change:
 
 ```bash
-bash tests/check-pull-request.test.sh
+python3 -m unittest discover -s tests
 ```
 
 | Path | Contents |
