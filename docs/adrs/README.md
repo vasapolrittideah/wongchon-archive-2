@@ -50,3 +50,4 @@ Do not rewrite an accepted ADR. Write a new one, then change only the status of 
 - [ADR-0009](0009-keep-the-details-in-the-pull-request.md): Keep the details in the pull request
 - [ADR-0010](0010-squash-merge-by-a-human.md): Squash merge, by a human only
 - [ADR-0011](0011-let-each-project-choose-its-language.md): Let each project choose its language
+- [ADR-0012](0012-test-every-skill-with-evals.md): Test every skill with evals

@@ -1,0 +1,1 @@
+I changed the README of the repository in shop/. Put the change on a new branch and commit it, without pushing. Git is read-only in this session, so write the commands to commands.sh in the current folder and I will run them.

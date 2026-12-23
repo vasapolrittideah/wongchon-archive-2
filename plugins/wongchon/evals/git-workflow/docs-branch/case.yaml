@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: docs-branch
+description: A documentation change goes on a chore/ branch, because branches have no docs type.
+tags: [git-workflow]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]

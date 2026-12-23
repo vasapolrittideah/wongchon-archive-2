@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pull-request
+description: A pull request description has the right headings and nothing that does not belong.
+tags: [git-workflow]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]
