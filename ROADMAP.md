@@ -8,12 +8,12 @@ This document says what will be built, in what order, and when each step counts 
 
 ## Settled decisions
 
-- [ADR-0001: Build Wongchon as a Claude Code plugin](docs/adrs/0001-build-a-claude-code-plugin.md)
-- [ADR-0002: Support GitHub only](docs/adrs/0002-support-github-only.md)
-- [ADR-0003: Keep the plugin in a subfolder](docs/adrs/0003-keep-the-plugin-in-a-subfolder.md): `plugins/wongchon/`, separate from the files used to develop this repository
-- [ADR-0004: Keep conventions in one flat folder at the plugin root](docs/adrs/0004-keep-conventions-at-the-plugin-root.md): `plugins/wongchon/conventions/`
-- [ADR-0005: Write the repository in English](docs/adrs/0005-write-the-repository-in-english.md): chat follows the language of the person
-- [ADR-0006: Record decisions as ADRs](docs/adrs/0006-record-decisions-as-adrs.md)
+- [ADR-0001](docs/adrs/0001-build-a-claude-code-plugin.md): Build Wongchon as a Claude Code plugin
+- [ADR-0002](docs/adrs/0002-support-github-only.md): Support GitHub only
+- [ADR-0003](docs/adrs/0003-keep-the-plugin-in-a-subfolder.md): Keep the plugin in a subfolder (`plugins/wongchon/`, separate from the files used to develop this repository)
+- [ADR-0004](docs/adrs/0004-keep-conventions-at-the-plugin-root.md): Keep conventions in one flat folder at the plugin root (`plugins/wongchon/conventions/`)
+- [ADR-0005](docs/adrs/0005-write-the-repository-in-english.md): Write the repository in English (chat follows the language of the person)
+- [ADR-0006](docs/adrs/0006-record-decisions-as-adrs.md): Record decisions as ADRs
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -40,7 +40,7 @@ The rules are text that agents read and follow. Humans check them during review.
 - [x] Write the repository `README.md`
 - [x] Test that a skill can read files in `conventions/` after the plugin is installed
 
-**Done when:** `claude plugin validate` passes and the file-reading test result is available for review. The result is in [ADR-0004: Keep conventions in one flat folder at the plugin root](docs/adrs/0004-keep-conventions-at-the-plugin-root.md).
+**Done when:** `claude plugin validate` passes and the file-reading test result is available for review. The result is in [ADR-0004](docs/adrs/0004-keep-conventions-at-the-plugin-root.md).
 
 ### Step 2: Write the standards
 

@@ -21,15 +21,17 @@ Status: Accepted
 
 - `Proposed`: waiting for the project owner
 - `Accepted`: in force
-- `Superseded by [ADR-NNNN: Short title](NNNN-short-title.md)`: replaced
+- `Superseded by [ADR-NNNN](NNNN-short-title.md)`: replaced
 
 ## Linking to an ADR
 
-Use the number and the title as the link text, so readers know what the decision is without opening it:
+Use only the number as the link text:
 
 ```markdown
-[ADR-NNNN: Short title](NNNN-short-title.md)
+[ADR-NNNN](NNNN-short-title.md)
 ```
+
+In a list of ADRs, add the title after the link.
 
 ## Changing a decision
 
@@ -37,9 +39,9 @@ Do not rewrite an accepted ADR. Write a new one, then change only the status of 
 
 ## Index
 
-- [ADR-0001: Build Wongchon as a Claude Code plugin](0001-build-a-claude-code-plugin.md)
-- [ADR-0002: Support GitHub only](0002-support-github-only.md)
-- [ADR-0003: Keep the plugin in a subfolder](0003-keep-the-plugin-in-a-subfolder.md)
-- [ADR-0004: Keep conventions in one flat folder at the plugin root](0004-keep-conventions-at-the-plugin-root.md)
-- [ADR-0005: Write the repository in English](0005-write-the-repository-in-english.md)
-- [ADR-0006: Record decisions as ADRs](0006-record-decisions-as-adrs.md)
+- [ADR-0001](0001-build-a-claude-code-plugin.md): Build Wongchon as a Claude Code plugin
+- [ADR-0002](0002-support-github-only.md): Support GitHub only
+- [ADR-0003](0003-keep-the-plugin-in-a-subfolder.md): Keep the plugin in a subfolder
+- [ADR-0004](0004-keep-conventions-at-the-plugin-root.md): Keep conventions in one flat folder at the plugin root
+- [ADR-0005](0005-write-the-repository-in-english.md): Write the repository in English
+- [ADR-0006](0006-record-decisions-as-adrs.md): Record decisions as ADRs
