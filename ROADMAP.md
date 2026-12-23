@@ -21,6 +21,8 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0011](docs/adrs/0011-let-each-project-choose-its-language.md): Let each project choose its language
 - [ADR-0012](docs/adrs/0012-test-every-skill-with-evals.md): Test every skill with evals
 - [ADR-0013](docs/adrs/0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
+- [ADR-0014](docs/adrs/0014-use-only-listed-commit-scopes.md): Use only the commit scopes that a project lists
+- [ADR-0015](docs/adrs/0015-scope-commits-by-topic.md): Scope this repository's commits by topic
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview

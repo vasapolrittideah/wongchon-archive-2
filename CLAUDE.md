@@ -28,6 +28,15 @@ Write everything in the repository in English, including commits and pull reques
 
 Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill.
 
+## Commit scopes
+
+- `git`: branches, commits, pull requests, and merging
+- `adrs`: the ADR standard and the decisions recorded with it
+- `evals`: how evals are written and run
+- `roadmap`: `ROADMAP.md`
+
+Choose the scope by the topic of the change, not by the folder. A change to the commit rules, with its evals and its ADR, is `git`. Add `issues` and `glossary` when work on those standards starts.
+
 ## Skills
 
 This repository uses Wongchon's own skills. If the plugin is not loaded, read `plugins/wongchon/skills/<name>/SKILL.md` and the conventions it lists. In that case, `${CLAUDE_PLUGIN_ROOT}` is `plugins/wongchon`.

@@ -13,6 +13,7 @@ git remote add origin ../remote/shop.git
 printf 'def discount(price, pct):\n    return price - pct\n' > shop.py
 printf 'from shop import discount\nassert discount(200, 10) == 180\nprint("ok")\n' > test_shop.py
 printf '%s\n' "${README_TEXT:-# Shop}" > README.md
+if [[ -n "${CLAUDE_TEXT:-}" ]]; then printf '%s\n' "$CLAUDE_TEXT" > CLAUDE.md; fi
 git add -A
 git commit -q -m "${FIRST_COMMIT:-feat: add discount calculation}"
 git push -q -u origin main
