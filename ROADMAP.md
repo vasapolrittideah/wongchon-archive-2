@@ -108,7 +108,7 @@ Starts once v0 has been used on real work and the rules have settled.
 The project owner has chosen:
 
 - The rules are in `conventions/glossary.md`.
-- The terms are in `GLOSSARY.md` at the root of each project, not in `docs/glossary.md`.
+- The terms are in `GLOSSARY.md` at the root of each project, not in `docs/glossary.md`. This keeps a file that AI agents must read before they start next to `CLAUDE.md`. The rest of the reason is personal preference.
 - The project's `CLAUDE.md` loads the terms with `@GLOSSARY.md`.
 - Each term has its meaning, its name in code (`In code`), and the words not to use for it (`Avoid`).
 
