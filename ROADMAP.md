@@ -4,7 +4,7 @@ Wongchon (Thai: วงจร, "a repeating cycle") is a Claude Code plugin that 
 
 This document says what will be built, in what order, and when each step counts as done.
 
-**Status:** v0 in progress.
+**Status:** v0 is complete. v0.1 is next, and its scope has to be agreed before work starts.
 
 ## Settled decisions
 
@@ -20,14 +20,15 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0010](docs/adrs/0010-squash-merge-by-a-human.md): Squash merge, by a human only
 - [ADR-0011](docs/adrs/0011-let-each-project-choose-its-language.md): Let each project choose its language
 - [ADR-0012](docs/adrs/0012-test-every-skill-with-evals.md): Test every skill with evals
+- [ADR-0013](docs/adrs/0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
 
 | Version | Goal | Status |
 |---|---|---|
-| v0 | Git and ADR standards that this repository follows itself | In progress |
-| v0.1 | Automated checks for the standards | Proposed |
+| v0 | Git and ADR standards that this repository follows itself | Done |
+| v0.1 | Automated checks for the standards | Next, proposed |
 | v0.2 | Other projects can install and use Wongchon | Proposed |
 | Later | The full SDLC is covered | Proposed |
 
@@ -70,10 +71,10 @@ The rules are text that agents read and follow. Humans check them during review.
 
 ### Step 4: Write the ADR standard
 
-- [ ] The project owner chooses whether adopters must write ADRs or are only encouraged to
-- [ ] Move the rules from `docs/adrs/README.md` to `conventions/adrs.md`, and keep only the index and a link there
-- [ ] Write evals for a skill that helps record a decision, then write the skill, linking directly to `conventions/adrs.md`
-- [ ] Point `CLAUDE.md` to the skill
+- [x] The project owner chooses whether adopters must write ADRs or are only encouraged to
+- [x] Move the rules from `docs/adrs/README.md` to `conventions/adrs.md`, and keep only the index and a link there
+- [x] Write evals for a skill that helps record a decision, then write the skill (`record-decision`), linking directly to `conventions/adrs.md`
+- [x] Point `CLAUDE.md` to the skill
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
 
@@ -119,7 +120,6 @@ Before designing a stage, read the full source articles again.
 
 | Decision | Needed before |
 |---|---|
-| Whether adopters must write ADRs or are only encouraged to | v0 step 4 |
 | Which license to use. The repository is public but has none | v0.2 |
 
 ## Out of scope for now

@@ -15,7 +15,7 @@ These rules apply to work on this repository. They are not shipped to adopters.
 3. **Stop and ask when blocked.** Look in the repository and the documentation first. If the project owner still has to choose, ask in chat, and say what is blocked and what you tried. Do not guess and continue. Never leave an open question in a pull request.
 4. **Summarize your understanding before starting.** State the goal, what is in and out of scope, your assumptions, and when the work is done. Wait for confirmation on large work. One line is enough for small work.
 5. **Show evidence that work is done.** Give the command you ran and its result. Say what was not checked.
-6. **Record decisions.** Write an ADR for each decision that later work depends on. Chat history does not carry over to new sessions.
+6. **Record decisions.** Follow the `record-decision` skill whenever the project owner makes a choice that later work depends on. Chat history does not carry over to new sessions.
 7. **Stay in scope.** Report other problems you find instead of fixing them.
 
 Subagents cannot ask the project owner questions. They return the question, and the main agent asks it.
@@ -26,9 +26,11 @@ Write everything in the repository in English, including commits and pull reques
 
 ## Git and GitHub
 
-Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill. If the plugin is not loaded, read `plugins/wongchon/skills/git-workflow/SKILL.md` and the conventions it lists. In that case, `${CLAUDE_PLUGIN_ROOT}` is `plugins/wongchon`.
+Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill.
 
 ## Skills
+
+This repository uses Wongchon's own skills. If the plugin is not loaded, read `plugins/wongchon/skills/<name>/SKILL.md` and the conventions it lists. In that case, `${CLAUDE_PLUGIN_ROOT}` is `plugins/wongchon`.
 
 - Write at least three eval cases before writing a new skill.
 - After changing a skill or a convention, run the evals of every skill that uses it, and report the result in the pull request.
@@ -41,7 +43,3 @@ Before naming a branch, committing, or opening a pull request, follow the `git-w
 - Tick finished items, update statuses, and fix typos without asking, then report it.
 - Ask before adding, removing, or reordering work, or changing when a step counts as done.
 - Ask before changing a settled decision, and record the change in a new ADR.
-
-## ADRs
-
-Follow `docs/adrs/README.md`.
