@@ -28,6 +28,14 @@ Write everything in the repository in English, including commits and pull reques
 
 Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill. If the plugin is not loaded, read `plugins/wongchon/skills/git-workflow/SKILL.md` and the conventions it lists. In that case, `${CLAUDE_PLUGIN_ROOT}` is `plugins/wongchon`.
 
+## Skills
+
+- Write at least three eval cases before writing a new skill.
+- After changing a skill or a convention, run the evals of every skill that uses it, and report the result in the pull request.
+- When an agent breaks a rule in real use, add a case for it.
+
+`plugins/wongchon/evals/README.md` explains how to run and write evals.
+
 ## Roadmap changes
 
 - Tick finished items, update statuses, and fix typos without asking, then report it.

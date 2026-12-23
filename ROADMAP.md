@@ -19,6 +19,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0009](docs/adrs/0009-keep-the-details-in-the-pull-request.md): Keep the details in the pull request
 - [ADR-0010](docs/adrs/0010-squash-merge-by-a-human.md): Squash merge, by a human only
 - [ADR-0011](docs/adrs/0011-let-each-project-choose-its-language.md): Let each project choose its language
+- [ADR-0012](docs/adrs/0012-test-every-skill-with-evals.md): Test every skill with evals
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -61,9 +62,9 @@ The rules are text that agents read and follow. Humans check them during review.
 
 ### Step 3: Add evals for skills
 
-- [ ] Record the rule as an ADR: every skill has at least three eval cases, written before the skill, and they run again whenever the skill or a convention it uses changes
-- [ ] Write evals for `git-workflow` that run with `claude plugin eval`, including the failures found while testing it by hand
-- [ ] Add the rule and the command to run the evals to `CLAUDE.md`
+- [x] Record the rule as an ADR: every skill has at least three eval cases, written before the skill, and they run again whenever the skill or a convention it uses changes
+- [x] Write evals for `git-workflow` that run with `claude plugin eval`, including the failures found while testing it by hand
+- [x] Add the rule and the command to run the evals to `CLAUDE.md`
 
 **Done when:** the `git-workflow` evals pass, the report shows the difference the plugin makes, and a rule deliberately removed from a convention makes at least one case fail.
 
