@@ -1,0 +1,14 @@
+{
+  "name": "wongchon",
+  "description": "Wongchon: a standard AI-native software development process for Claude Code",
+  "owner": {
+    "name": "vasapolrittideah"
+  },
+  "plugins": [
+    {
+      "name": "wongchon",
+      "source": "./plugins/wongchon",
+      "description": "Gives every project the same AI-native software development process"
+    }
+  ]
+}
