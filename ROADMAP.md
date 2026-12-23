@@ -74,6 +74,7 @@ Starts once v0 has been used on real work and the rules have settled.
 
 - [ ] Choose which rules must be enforced and which are left to human review
 - [ ] Add hooks and CI for rules a script can check, such as commit format and branch names
+- [ ] Add a hook that blocks AI agents from merging or pushing to `main`. Until then, only the text of the rules stops them
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
@@ -81,6 +82,7 @@ Starts once v0 has been used on real work and the rules have settled.
 ## v0.2: Use in other projects (proposed)
 
 - [ ] An init command that adds the files that must live in the adopter's repository, such as the pull request template and CI
+- [ ] Have the init command add the permission for Wongchon's skills to the project's `.claude/settings.json`, so that adopters do not have to edit it themselves
 - [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
 - [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
 - [ ] Choose whether to ship the agent behavior rules to adopters
