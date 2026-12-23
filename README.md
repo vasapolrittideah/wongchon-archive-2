@@ -6,7 +6,11 @@ You define what your project needs. AI agents do the work, following professiona
 
 ## Status
 
-Early development. The plugin can be installed, but it does not contain any skills yet. See the [roadmap](ROADMAP.md) for what comes next.
+Early development. See the [roadmap](ROADMAP.md) for what comes next.
+
+| Skill | What it does |
+|---|---|
+| `git-workflow` | Gives AI agents one standard for branches, commits, pull requests, and merging |
 
 ## Requirements
 
@@ -18,6 +22,16 @@ Early development. The plugin can be installed, but it does not contain any skil
 ```bash
 claude plugin marketplace add vasapolrittideah/wongchon
 claude plugin install wongchon@wongchon
+```
+
+Claude uses the skills by itself when they apply. Claude Code asks you to approve a skill first. To approve it in advance, which you need for non-interactive runs, add this to the project's `.claude/settings.json`. It takes effect once you have trusted the folder in Claude Code:
+
+```json
+{
+  "permissions": {
+    "allow": ["Skill(wongchon:git-workflow)"]
+  }
+}
 ```
 
 ## Develop

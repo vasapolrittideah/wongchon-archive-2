@@ -24,6 +24,10 @@ Subagents cannot ask the project owner questions. They return the question, and 
 
 Write everything in the repository in English, including commits and pull requests. In chat, reply in the language the person writes in.
 
+## Git and GitHub
+
+Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill. If the plugin is not loaded, read `plugins/wongchon/skills/git-workflow/SKILL.md` and the conventions it lists. In that case, `${CLAUDE_PLUGIN_ROOT}` is `plugins/wongchon`.
+
 ## Roadmap changes
 
 - Tick finished items, update statuses, and fix typos without asking, then report it.
