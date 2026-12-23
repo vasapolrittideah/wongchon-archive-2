@@ -17,3 +17,5 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0011](0011-let-each-project-choose-its-language.md): Let each project choose its language
 - [ADR-0012](0012-test-every-skill-with-evals.md): Test every skill with evals
 - [ADR-0013](0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
+- [ADR-0014](0014-use-only-listed-commit-scopes.md): Use only the commit scopes that a project lists
+- [ADR-0015](0015-scope-commits-by-topic.md): Scope this repository's commits by topic

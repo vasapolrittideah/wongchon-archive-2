@@ -26,6 +26,24 @@ Commits follow [Conventional Commits 1.0.0](https://www.conventionalcommits.org/
 
 Do not invent other types. If two types fit, the commit probably does two things. Split it.
 
+## Scope
+
+A scope names the part of the project that changed, as in `fix(pricing): round discounts to the nearest cent`. Use one only when the project lists its scopes in its `CLAUDE.md`:
+
+```markdown
+## Commit scopes
+
+- `pricing`: prices and discounts
+- `checkout`: the cart and payment
+```
+
+- Read the list before you write the first commit.
+- Decide by what the change is about, not by which files it touches. Renaming a pricing function is about `pricing`, even when a file in checkout calls it.
+- When the change is about exactly one scope in the list, use that scope.
+- When it is about several scopes or none, leave the scope out.
+- When the project has no list, never use a scope, even if earlier commits have one.
+- Do not invent a scope. Propose a new one to the person you work for instead.
+
 ## Title
 
 - Write a command that completes "If applied, this commit will ...".
@@ -45,7 +63,7 @@ To mention an issue, use the footer `Refs: #12`. Put closing keywords such as `C
 
 Add `!` before the colon, as in `feat!: drop support for Node 18`, and explain the change in a `BREAKING CHANGE: <description>` footer.
 
-## Scope of a commit
+## Size of a commit
 
 One commit makes one logical change, and the project still works after it.
 
