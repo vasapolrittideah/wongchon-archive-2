@@ -11,8 +11,8 @@ claude plugin eval . --scaffold --allow-tools Bash Write Edit --concurrency 6 --
 ```
 
 - Every case must score 1.0. The command exits with 1 if any case scores lower.
-- Each case runs three times with the plugin and three times without it. Every run is a paid model call. A full run of the eighteen cases costs about $9 at list price. Add `--tag <skill>` to run the cases of one skill.
-- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All eighteen cases then cost about $0.40. Add `--case <name>` to run only one.
+- Each case runs three times with the plugin and three times without it. Every run is a paid model call. A full run of the twenty cases costs about $10 at list price. Add `--tag <skill>` to run the cases of one skill.
+- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All twenty cases then cost about $0.45. Add `--case <name>` to run only one.
 - Before opening the pull request, run the full command on the default model. Report the result and the model.
 - On Linux, install `bubblewrap` and `socat` first.
 

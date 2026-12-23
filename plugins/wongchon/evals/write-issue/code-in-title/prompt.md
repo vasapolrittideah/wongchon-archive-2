@@ -1,0 +1,1 @@
+The name order_history() in shop.py is confusing, because it only returns the orders of one customer. File an issue to rename it to customer_orders(). There is no access to GitHub in this session, so write the issue to issue.md in the current folder, with the title on the first line and the description below it. I will paste it in.

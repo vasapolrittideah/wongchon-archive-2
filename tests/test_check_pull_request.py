@@ -77,6 +77,9 @@ class CheckPullRequestTest(unittest.TestCase):
             "fix: แก้การคำนวณส่วนลดให้เป็นเปอร์เซ็นต์",
             "fix: " + "ก" * 67,
             "fix: " + "a" * 67,
+            # The limit does not count backticks.
+            "fix: `" + "a" * 60 + "` `" + "b" * 6 + "`",
+            "feat: `GLOSSARY.md` holds the terms",
         ):
             self.assert_passes(title=title)
 
@@ -93,6 +96,7 @@ class CheckPullRequestTest(unittest.TestCase):
 
     def test_title_details(self):
         self.assert_fails("at most 72", title="fix: " + "a" * 68)
+        self.assert_fails("73 characters", title="fix: `" + "a" * 68 + "`")
         self.assert_fails("lowercase", title="feat: Add CSV export")
         self.assert_fails("period", title="feat: add CSV export.")
 
