@@ -40,7 +40,7 @@ claude plugin validate --strict plugins/wongchon
 | `plugins/wongchon/` | The plugin. Only this folder is shipped to adopters |
 | `plugins/wongchon/conventions/` | The standards |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
-| `.claude/CLAUDE.md` | Rules for AI agents that work on this repository |
+| `CLAUDE.md` | Rules for AI agents that work on this repository |
 
 ## Background
 

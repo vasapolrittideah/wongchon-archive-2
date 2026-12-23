@@ -34,7 +34,7 @@ The rules are text that agents read and follow. Humans check them during review.
 ### Step 1: Set up the structure
 
 - [x] Create `.claude-plugin/marketplace.json` and `plugins/wongchon/.claude-plugin/plugin.json`
-- [x] Write the agent behavior rules in `.claude/CLAUDE.md` (they apply to this repository only)
+- [x] Write the agent behavior rules in `CLAUDE.md` (they apply to this repository only)
 - [x] Write `conventions/README.md` as an index: what each file covers, which skills use it, and how to add a file
 - [x] Record the settled decisions in `docs/adrs/`
 - [x] Write the repository `README.md`
@@ -49,7 +49,7 @@ The rules are text that agents read and follow. Humans check them during review.
 - [ ] Record the choices as ADRs
 - [ ] Write `commits.md`, `branches.md`, `pull-requests.md`, and `merging.md`
 - [ ] Write `skills/git-workflow/SKILL.md`, linking directly to every file
-- [ ] Point `.claude/CLAUDE.md` to the skill
+- [ ] Point `CLAUDE.md` to the skill
 - [ ] Add `.github/pull_request_template.md`
 
 What was chosen:
