@@ -131,6 +131,7 @@ Work:
 
 - [ ] An init command that adds the files that must live in the adopter's repository, such as the pull request template and CI
 - [ ] Have the init command add the permission for Wongchon's skills to the project's `.claude/settings.json`, so that adopters do not have to edit it themselves
+- [ ] Have the init command turn on the hook that blocks merging, in the project's `.claude/settings.json`. The plugin does not turn it on by itself ([ADR-0019](docs/adrs/0019-affect-only-projects-that-use-wongchon.md))
 - [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
 - [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
 - [ ] Choose which of these the init command also sets up, because the standards from v0.1 depend on them:
