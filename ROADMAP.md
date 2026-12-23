@@ -28,7 +28,7 @@ This document says what will be built, in what order, and when each step counts 
 | Version | Goal | Status |
 |---|---|---|
 | v0 | Git and ADR standards that this repository follows itself | Done |
-| v0.1 | Automated checks for the standards | Next, proposed |
+| v0.1 | Automated checks for the standards, and standards for issues, labels, and milestones | Next, proposed |
 | v0.2 | Other projects can install and use Wongchon | Proposed |
 | Later | The full SDLC is covered | Proposed |
 
@@ -78,7 +78,9 @@ The rules are text that agents read and follow. Humans check them during review.
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
 
-## v0.1: Automated checks (proposed)
+## v0.1: Automated checks and issue standards (proposed)
+
+### Step 1: Add automated checks
 
 Starts once v0 has been used on real work and the rules have settled.
 
@@ -89,6 +91,17 @@ Starts once v0 has been used on real work and the rules have settled.
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
+
+### Step 2: Write the standards for issues, labels, and milestones
+
+- [ ] Research and present options for issues, labels, and milestones on GitHub
+- [ ] The project owner chooses
+- [ ] Record the choices as ADRs
+- [ ] Write the conventions for issues, labels, and milestones
+- [ ] Write the evals, then add the conventions to `git-workflow` or to a new skill
+- [ ] Set up this repository's own issues, labels, and milestones to match
+
+**Done when:** the evals pass, and at least one issue in this repository follows the standards, has been closed by a pull request, and has passed human review.
 
 ## v0.2: Use in other projects (proposed)
 
@@ -115,6 +128,10 @@ Stages are added one at a time, starting where work waits longest.
 | Maintain | Diagnoses problems and writes a new `intent.md` | Chooses what to fix |
 
 Before designing a stage, read the full source articles again.
+
+Work that does not belong to one stage:
+
+- [ ] Write the standard for GitHub Projects, building on the standards for issues, labels, and milestones from v0.1
 
 ## Open decisions
 
