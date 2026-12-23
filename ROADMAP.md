@@ -12,7 +12,7 @@ This document says what will be built, in what order, and when each step counts 
 - It supports GitHub only ([0002](docs/adrs/0002-support-github-only.md)).
 - The plugin lives in `plugins/wongchon/`, separate from the files used to develop this repository ([0003](docs/adrs/0003-keep-the-plugin-in-a-subfolder.md)).
 - The standards live in `plugins/wongchon/conventions/`, without subfolders ([0004](docs/adrs/0004-keep-conventions-at-the-plugin-root.md)).
-- The repository is written in English, and chat with the project owner is in Thai ([0005](docs/adrs/0005-write-the-repository-in-english.md)).
+- The repository is written in English, and AI agents chat in the language of the person they talk to ([0005](docs/adrs/0005-write-the-repository-in-english.md)).
 - Decisions are recorded as ADRs ([0006](docs/adrs/0006-record-decisions-as-adrs.md)).
 - Wongchon is developed with Wongchon (dogfooding).
 

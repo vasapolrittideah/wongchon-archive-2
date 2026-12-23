@@ -22,7 +22,7 @@ Subagents cannot ask the project owner questions. They return the question, and 
 
 ## Language
 
-Write everything in the repository in English, including commits and pull requests. Chat with the project owner in Thai.
+Write everything in the repository in English, including commits and pull requests. In chat, reply in the language the person writes in.
 
 ## Roadmap changes
 
