@@ -445,7 +445,7 @@ class ActionCheck:
             self.branch = others[0]
 
     def check_new_branch(self, name):
-        if UNKNOWN in name:
+        if UNKNOWN in name or self.is_protected(name):
             return
         for problem in check_branch(name):
             self.warn(
