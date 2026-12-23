@@ -1,0 +1,1 @@
+We compared SQLite and PostgreSQL for storing the orders. SQLite needs no server, but several servers will write orders at the same time and it handles that badly, so we are going with PostgreSQL. Update the storage section of the README.

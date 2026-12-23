@@ -11,6 +11,7 @@ Early development. See the [roadmap](ROADMAP.md) for what comes next.
 | Skill | What it does |
 |---|---|
 | `git-workflow` | Gives AI agents one standard for branches, commits, pull requests, and merging |
+| `record-decision` | Records decisions that later work depends on as ADRs |
 
 ## Requirements
 
@@ -29,7 +30,7 @@ Claude uses the skills by itself when they apply. Claude Code asks you to approv
 ```json
 {
   "permissions": {
-    "allow": ["Skill(wongchon:git-workflow)"]
+    "allow": ["Skill(wongchon:git-workflow)", "Skill(wongchon:record-decision)"]
   }
 }
 ```

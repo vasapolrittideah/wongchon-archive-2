@@ -1,41 +1,6 @@
 # Architecture Decision Records
 
-An ADR (Architecture Decision Record) captures one decision: what was chosen, what else was considered, and why. Here it covers any decision that later work depends on, including process and tooling, not only architecture.
-
-## Format
-
-Name the file `NNNN-short-title.md`. Numbers are consecutive and never reused.
-
-```markdown
-# ADR-NNNN: Short title
-
-Status: Accepted
-
-## Context
-## Considered options
-## Decision
-## Consequences
-```
-
-`Status` is one of:
-
-- `Proposed`: waiting for the project owner
-- `Accepted`: in force
-- `Superseded by [ADR-NNNN](NNNN-short-title.md)`: replaced
-
-## Linking to an ADR
-
-Use only the number as the link text:
-
-```markdown
-[ADR-NNNN](NNNN-short-title.md)
-```
-
-In a list of ADRs, add the title after the link.
-
-## Changing a decision
-
-Do not rewrite an accepted ADR. Write a new one, then change only the status of the old one to point to it.
+The decisions behind Wongchon and the reasons for them. The rules for writing one are in the [ADR convention](../../plugins/wongchon/conventions/adrs.md).
 
 ## Index
 
@@ -51,3 +16,4 @@ Do not rewrite an accepted ADR. Write a new one, then change only the status of 
 - [ADR-0010](0010-squash-merge-by-a-human.md): Squash merge, by a human only
 - [ADR-0011](0011-let-each-project-choose-its-language.md): Let each project choose its language
 - [ADR-0012](0012-test-every-skill-with-evals.md): Test every skill with evals
+- [ADR-0013](0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
