@@ -28,7 +28,7 @@ This document says what will be built, in what order, and when each step counts 
 | Version | Goal | Status |
 |---|---|---|
 | v0 | Git and ADR standards that this repository follows itself | Done |
-| v0.1 | Automated checks for the standards, and standards for issues, labels, and milestones | Next, proposed |
+| v0.1 | Automated checks for the standards, and standards for issues, labels, milestones, and the glossary | Next, proposed |
 | v0.2 | Other projects can install and use Wongchon | Proposed |
 | Later | The full SDLC is covered | Proposed |
 
@@ -78,7 +78,7 @@ The rules are text that agents read and follow. Humans check them during review.
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
 
-## v0.1: Automated checks and issue standards (proposed)
+## v0.1: Automated checks, issue standards, and glossary (proposed)
 
 ### Step 1: Add automated checks
 
@@ -102,6 +102,24 @@ Starts once v0 has been used on real work and the rules have settled.
 - [ ] Set up this repository's own issues, labels, and milestones to match
 
 **Done when:** the evals pass, and at least one issue in this repository follows the standards, has been closed by a pull request, and has passed human review.
+
+### Step 3: Write the glossary standard
+
+The project owner has chosen:
+
+- The rules are in `conventions/glossary.md`.
+- The terms are in `GLOSSARY.md` at the root of each project, not in `docs/glossary.md`. This keeps a file that AI agents must read before they start next to `CLAUDE.md`. The rest of the reason is personal preference.
+- The project's `CLAUDE.md` loads the terms with `@GLOSSARY.md`.
+- Each term has its meaning, its name in code (`In code`), and the words not to use for it (`Avoid`).
+
+Work:
+
+- [ ] Record these choices as an ADR when work on this step starts
+- [ ] Write `conventions/glossary.md`
+- [ ] Write the evals, then add the convention to an existing skill or to a new one
+- [ ] Add `GLOSSARY.md` to this repository and load it in `CLAUDE.md`
+
+**Done when:** the evals pass, and this repository's `GLOSSARY.md` follows the standard and has passed human review.
 
 ## v0.2: Use in other projects (proposed)
 
