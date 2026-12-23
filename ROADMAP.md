@@ -28,6 +28,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0018](docs/adrs/0018-keep-running-evals-by-hand.md): Keep running evals by hand
 - [ADR-0019](docs/adrs/0019-affect-only-projects-that-use-wongchon.md): Affect only the projects that use Wongchon
 - [ADR-0020](docs/adrs/0020-write-the-scripts-in-python.md): Write the scripts in Python
+- [ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -150,14 +151,14 @@ Stages are added one at a time, starting where work waits longest.
 
 | Stage | AI agent | Human |
 |---|---|---|
-| Plan | Drafts `intent.md` | Accepts or closes it |
+| Define | Drafts `intent.md` | Accepts or closes it |
 | Design | Writes `spec.md` | Approves the spec |
 | Build | Writes `plan.md`, then the code and tests | Approves the plan |
-| Test | Runs the tests and fixes failures | Reviews the evidence |
+| Verify | Runs the tests and fixes failures | Reviews the evidence |
 | Deploy | Opens and reviews pull requests | Approves the merge and release |
 | Maintain | Diagnoses problems and writes a new `intent.md` | Chooses what to fix |
 
-Before designing a stage, read the full source articles again.
+Before designing a stage, read the full source articles again. They call Define "Plan" and Verify "Test" ([ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md)).
 
 Work that does not belong to one stage:
 
