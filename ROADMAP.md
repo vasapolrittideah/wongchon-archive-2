@@ -59,11 +59,19 @@ The rules are text that agents read and follow. Humans check them during review.
 
 **Done when:** at least one pull request in this repository follows all the standards and has passed human review.
 
-### Step 3: Write the ADR standard
+### Step 3: Add evals for skills
+
+- [ ] Record the rule as an ADR: every skill has at least three eval cases, written before the skill, and they run again whenever the skill or a convention it uses changes
+- [ ] Write evals for `git-workflow` that run with `claude plugin eval`, including the failures found while testing it by hand
+- [ ] Add the rule and the command to run the evals to `CLAUDE.md`
+
+**Done when:** the `git-workflow` evals pass, the report shows the difference the plugin makes, and a rule deliberately removed from a convention makes at least one case fail.
+
+### Step 4: Write the ADR standard
 
 - [ ] The project owner chooses whether adopters must write ADRs or are only encouraged to
 - [ ] Move the rules from `docs/adrs/README.md` to `conventions/adrs.md`, and keep only the index and a link there
-- [ ] Write a skill that helps record a decision, linking directly to `conventions/adrs.md`
+- [ ] Write evals for a skill that helps record a decision, then write the skill, linking directly to `conventions/adrs.md`
 - [ ] Point `CLAUDE.md` to the skill
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
@@ -74,6 +82,7 @@ Starts once v0 has been used on real work and the rules have settled.
 
 - [ ] Choose which rules must be enforced and which are left to human review
 - [ ] Add hooks and CI for rules a script can check, such as commit format and branch names
+- [ ] Run the evals in CI when a skill or convention changes. This needs an API key or token and costs money on every run
 - [ ] Add a hook that blocks AI agents from merging or pushing to `main`. Until then, only the text of the rules stops them
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
@@ -109,7 +118,7 @@ Before designing a stage, read the full source articles again.
 
 | Decision | Needed before |
 |---|---|
-| Whether adopters must write ADRs or are only encouraged to | v0 step 3 |
+| Whether adopters must write ADRs or are only encouraged to | v0 step 4 |
 | Which license to use. The repository is public but has none | v0.2 |
 
 ## Out of scope for now
