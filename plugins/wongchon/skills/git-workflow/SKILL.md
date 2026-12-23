@@ -17,7 +17,7 @@ Read the convention for the step you are about to take, then follow it. Do not w
 
 ## Steps
 
-1. **Start.** Fetch the latest `main` and create a branch from it. If the environment already gave you a branch, use that one.
+1. **Start.** Fetch the latest `main` and create a branch from it. If a tool already created a branch for you, use it, but give it a name that follows the convention before the first push.
 2. **Commit.** Make one commit for each logical change.
 3. **Check.** Run the project's checks and read the whole diff against `main`. Remove anything that does not belong.
 4. **Ask.** If anything still needs a human decision, ask in chat and wait. Do not open the pull request with the question in it.

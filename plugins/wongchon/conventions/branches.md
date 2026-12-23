@@ -18,7 +18,15 @@ Branch names follow [Conventional Branch 1.1.0](https://conventionalbranch.org/)
 
 These are not the same as commit types. There is no `docs/` branch, for example. Use `chore/`.
 
-An AI tool's own prefix, such as `claude/`, is allowed only when the tool sets the branch name. When you choose the name, use a type from the table.
+Use a type from the table for branches created by AI agents too. A name should say what the work is, not which tool did it.
+
+Some tools create a branch with a name of their own, such as `claude/bright-fox-a1b2` or `worktree-bright-fox`. Rename it before the first push:
+
+```bash
+git branch -m feat/export-to-csv
+```
+
+Keep the tool's name only when the branch is already pushed, or when the environment does not allow pushing to another branch.
 
 ## Description
 
