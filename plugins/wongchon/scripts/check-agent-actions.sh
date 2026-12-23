@@ -11,8 +11,8 @@
 # ruleset on GitHub protects main from that, but nothing else stops a merge.
 
 if ! type check_title > /dev/null 2>&1; then
-  # shellcheck source=plugins/wongchon/scripts/rules.sh
-  source "$(dirname "${BASH_SOURCE[0]}")/rules.sh" || exit 3
+  # shellcheck source=plugins/wongchon/scripts/commit-and-branch-rules.sh
+  source "$(dirname "${BASH_SOURCE[0]}")/commit-and-branch-rules.sh" || exit 3
 fi
 
 # Splits a shell script into its simple commands, so that a rule can tell a

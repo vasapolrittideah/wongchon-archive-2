@@ -1,5 +1,5 @@
 #!/bin/bash
-# Tests for plugins/wongchon/scripts/guard.sh
+# Tests for plugins/wongchon/scripts/check-agent-actions.sh
 # shellcheck disable=SC2016
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
 scripts=$PWD/plugins/wongchon/scripts
@@ -30,7 +30,7 @@ passed=0 failed=0
 # run <block|warn|allow> <text in the message> <name> <hook input>
 run() {
   local output status got
-  output=$(printf '%s' "$4" | bash "$scripts/guard.sh" 2>&1)
+  output=$(printf '%s' "$4" | bash "$scripts/check-agent-actions.sh" 2>&1)
   status=$?
   case $status in 0) got=allow; [[ $output == *additionalContext* ]] && got=warn ;; 2) got=block ;; *) got="exit $status" ;; esac
   if [[ $got == "$1" && $output == *"$2"* && ( $got != allow || -z $output ) ]]; then passed=$((passed + 1)); else
