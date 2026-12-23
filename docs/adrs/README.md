@@ -19,3 +19,6 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0013](0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
 - [ADR-0014](0014-use-only-listed-commit-scopes.md): Use only the commit scopes that a project lists
 - [ADR-0015](0015-scope-commits-by-topic.md): Scope this repository's commits by topic
+- [ADR-0016](0016-enforce-rules-with-rulesets-ci-and-a-hook.md): Enforce rules with rulesets, CI, and a hook
+- [ADR-0017](0017-let-agents-use-the-owners-github-account.md): Let agents use the owner's GitHub account
+- [ADR-0018](0018-keep-running-evals-by-hand.md): Keep running evals by hand
