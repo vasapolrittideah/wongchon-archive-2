@@ -24,3 +24,5 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0018](0018-keep-running-evals-by-hand.md): Keep running evals by hand
 - [ADR-0019](0019-affect-only-projects-that-use-wongchon.md): Affect only the projects that use Wongchon
 - [ADR-0020](0020-write-the-scripts-in-python.md): Write the scripts in Python
+- [ADR-0021](0021-write-issues-in-two-formats.md): Write issues in two formats
+- [ADR-0022](0022-use-issue-types-and-one-label.md): Use issue types and one label

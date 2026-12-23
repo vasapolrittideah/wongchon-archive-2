@@ -28,6 +28,8 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0018](docs/adrs/0018-keep-running-evals-by-hand.md): Keep running evals by hand
 - [ADR-0019](docs/adrs/0019-affect-only-projects-that-use-wongchon.md): Affect only the projects that use Wongchon
 - [ADR-0020](docs/adrs/0020-write-the-scripts-in-python.md): Write the scripts in Python
+- [ADR-0021](docs/adrs/0021-write-issues-in-two-formats.md): Write issues in two formats
+- [ADR-0022](docs/adrs/0022-use-issue-types-and-one-label.md): Use issue types and one label
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -35,7 +37,7 @@ This document says what will be built, in what order, and when each step counts 
 | Version | Goal | Status |
 |---|---|---|
 | v0 | Git and ADR standards that this repository follows itself | Done |
-| v0.1 | Automated checks for the standards, and standards for issues, labels, milestones, and the glossary | Next, proposed |
+| v0.1 | Automated checks for the standards, and standards for issues, labels, and the glossary | Next, proposed |
 | v0.2 | Other projects can install and use Wongchon | Proposed |
 | Later | The full SDLC is covered | Proposed |
 
@@ -93,20 +95,20 @@ Starts once v0 has been used on real work and the rules have settled.
 
 - [x] Choose which rules must be enforced and which are left to human review
 - [x] Add hooks and CI for rules a script can check, such as commit format and branch names
-- [ ] Create the ruleset for `main`: require a pull request, squash merging, and passing checks. A repository admin has to do this
+- [x] Create the ruleset for `main`: require a pull request, squash merging, and passing checks. A repository admin has to do this
 - [x] Add a hook that blocks AI agents from merging or pushing to `main`
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
 
-### Step 2: Write the standards for issues, labels, and milestones
+### Step 2: Write the standards for issues and labels
 
-- [ ] Research and present options for issues, labels, and milestones on GitHub
-- [ ] The project owner chooses
-- [ ] Record the choices as ADRs
-- [ ] Write the conventions for issues, labels, and milestones
+- [x] Research and present options for issues and labels on GitHub
+- [x] The project owner chooses
+- [x] Record the choices as ADRs
+- [ ] Write the conventions for issues and labels
 - [ ] Write the evals, then add the conventions to `git-workflow` or to a new skill
-- [ ] Set up this repository's own issues, labels, and milestones to match
+- [ ] Set up this repository's own issues and labels to match
 
 **Done when:** the evals pass, and at least one issue in this repository follows the standards, has been closed by a pull request, and has passed human review.
 
@@ -136,7 +138,7 @@ Work:
 - [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
 - [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
 - [ ] Choose which of these the init command also sets up, because the standards from v0.1 depend on them:
-  - The labels and milestones, which are kept on GitHub and not in files
+  - The labels, which are kept on GitHub and not in files
   - `GLOSSARY.md`, and the line in `CLAUDE.md` that loads it
   - The list of commit scopes in `CLAUDE.md`, if the project wants to use scopes
 - [ ] Choose whether to ship the agent behavior rules to adopters
@@ -161,7 +163,8 @@ Before designing a stage, read the full source articles again.
 
 Work that does not belong to one stage:
 
-- [ ] Write the standard for GitHub Projects, building on the standards for issues, labels, and milestones from v0.1
+- [ ] Choose whether to have a standard for milestones, and which one
+- [ ] Write the standard for GitHub Projects, building on the standards for issues and labels from v0.1
 
 ## Open decisions
 
