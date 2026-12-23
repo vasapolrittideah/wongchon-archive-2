@@ -91,9 +91,9 @@ The rules are text that agents read and follow. Humans check them during review.
 Starts once v0 has been used on real work and the rules have settled.
 
 - [x] Choose which rules must be enforced and which are left to human review
-- [ ] Add hooks and CI for rules a script can check, such as commit format and branch names
+- [x] Add hooks and CI for rules a script can check, such as commit format and branch names
 - [ ] Create the ruleset for `main`: require a pull request, squash merging, and passing checks. A repository admin has to do this
-- [ ] Add a hook that blocks AI agents from merging or pushing to `main`. Until then, only the text of the rules stops them
+- [x] Add a hook that blocks AI agents from merging or pushing to `main`
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.

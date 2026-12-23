@@ -33,3 +33,4 @@ jobs:
         with:
           persist-credentials: false
       - run: bash tests/check-pull-request.test.sh
+      - run: bash tests/guard.test.sh

@@ -58,13 +58,16 @@ Test the scripts after a change:
 
 ```bash
 bash tests/check-pull-request.test.sh
+bash tests/guard.test.sh
 ```
+
+A hook in `.claude/settings.json` stops AI agents from merging, pushing to `main`, and writing commit titles that break the format. It runs the script from `origin/main`, so a change to the script takes effect once it is merged and fetched. If a merged mistake blocks other work, a human can remove the hook from that file until it is fixed.
 
 | Path | Contents |
 |---|---|
 | `plugins/wongchon/` | The plugin. Only this folder is shipped to adopters |
 | `plugins/wongchon/conventions/` | The standards |
-| `plugins/wongchon/scripts/` | Checks for the rules that a script can check |
+| `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
 | `tests/` | Tests for the scripts |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
 | `CLAUDE.md` | Rules for AI agents that work on this repository |

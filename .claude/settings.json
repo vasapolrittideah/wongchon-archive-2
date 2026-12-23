@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "s=$(git -C \"$CLAUDE_PROJECT_DIR\" show origin/main:plugins/wongchon/scripts/rules.sh origin/main:plugins/wongchon/scripts/guard.sh 2>/dev/null) || s=$(cat \"$CLAUDE_PROJECT_DIR/plugins/wongchon/scripts/rules.sh\" \"$CLAUDE_PROJECT_DIR/plugins/wongchon/scripts/guard.sh\") && bash -c \"$s\"",
+            "timeout": 20,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}
