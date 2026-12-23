@@ -22,7 +22,6 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0012](docs/adrs/0012-test-every-skill-with-evals.md): Test every skill with evals
 - [ADR-0013](docs/adrs/0013-require-adrs-that-meet-the-criteria.md): Require ADRs for decisions that meet the criteria
 - [ADR-0014](docs/adrs/0014-use-only-listed-commit-scopes.md): Use only the commit scopes that a project lists
-- [ADR-0015](docs/adrs/0015-scope-commits-by-topic.md): Scope this repository's commits by topic
 - [ADR-0016](docs/adrs/0016-enforce-rules-with-rulesets-ci-and-a-hook.md): Enforce rules with rulesets, CI, and a hook
 - [ADR-0017](docs/adrs/0017-let-agents-use-the-owners-github-account.md): Let agents use the owner's GitHub account
 - [ADR-0018](docs/adrs/0018-keep-running-evals-by-hand.md): Keep running evals by hand
@@ -30,6 +29,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0020](docs/adrs/0020-write-the-scripts-in-python.md): Write the scripts in Python
 - [ADR-0021](docs/adrs/0021-write-issues-in-two-formats.md): Write issues in two formats
 - [ADR-0022](docs/adrs/0022-use-issue-types-and-one-label.md): Use issue types and one label
+- [ADR-0023](docs/adrs/0023-list-only-the-scopes-that-recur.md): List only the commit scopes that recur in this repository
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview

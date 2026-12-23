@@ -30,13 +30,11 @@ Before naming a branch, committing, or opening a pull request, follow the `git-w
 
 ## Commit scopes
 
-- `git`: branches, commits, pull requests, and merging
-- `adrs`: the ADR standard and the decisions recorded with it
-- `evals`: how evals are written and run
-- `issues`: issues and their labels
+- `git`: the rules for branches, commits, pull requests, and merging
+- `checks`: the hook and the checks in CI
 - `roadmap`: `ROADMAP.md`
 
-Choose the scope by the topic of the change, not by the folder. A change to the commit rules, with its evals and its ADR, is `git`. Add `glossary` when work on that standard starts.
+Choose the scope by the topic of the change, not by the folder. A change to the commit rules, with its evals and its ADR, is `git`. Leave the scope out for everything else. Propose a new scope only when changes to its topic keep coming back.
 
 ## Skills
 
