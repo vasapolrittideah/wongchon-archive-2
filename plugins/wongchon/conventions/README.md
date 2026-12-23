@@ -10,6 +10,7 @@ Conventions describe what correct work looks like, such as the format of a commi
 | `branches.md` | Branch names | `git-workflow` | Planned |
 | `pull-requests.md` | Pull request titles and descriptions | `git-workflow` | Planned |
 | `merging.md` | How changes reach `main` | `git-workflow` | Planned |
+| `adrs.md` | Architecture Decision Records | Not named yet | Planned |
 
 ## Adding a convention
 

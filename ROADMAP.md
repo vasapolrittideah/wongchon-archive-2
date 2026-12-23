@@ -20,14 +20,14 @@ This document says what will be built, in what order, and when each step counts 
 
 | Version | Goal | Status |
 |---|---|---|
-| v0 | Git standards that this repository follows itself | In progress |
+| v0 | Git and ADR standards that this repository follows itself | In progress |
 | v0.1 | Automated checks for the standards | Proposed |
 | v0.2 | Other projects can install and use Wongchon | Proposed |
 | Later | The full SDLC is covered | Proposed |
 
 Proposed items can change and must be agreed again before work on them starts.
 
-## v0: Git standards
+## v0: Git and ADR standards
 
 The rules are text that agents read and follow. Humans check them during review. Nothing is enforced automatically yet.
 
@@ -42,7 +42,7 @@ The rules are text that agents read and follow. Humans check them during review.
 
 **Done when:** `claude plugin validate` passes and the file-reading test result is available for review. The result is in [ADR-0004](docs/adrs/0004-keep-conventions-at-the-plugin-root.md).
 
-### Step 2: Write the standards
+### Step 2: Write the Git standards
 
 - [x] Research and present options for commits, branches, pull requests, and merging
 - [x] The project owner chooses
@@ -60,6 +60,15 @@ What was chosen:
 - **Merging:** squash only, with the pull request title as the whole commit message. A human always merges.
 
 **Done when:** at least one pull request in this repository follows all the standards and has passed human review.
+
+### Step 3: Write the ADR standard
+
+- [ ] The project owner chooses whether adopters must write ADRs or are only encouraged to
+- [ ] Move the rules from `docs/adrs/README.md` to `conventions/adrs.md`, and keep only the index and a link there
+- [ ] Write a skill that helps record a decision, linking directly to `conventions/adrs.md`
+- [ ] Point `CLAUDE.md` to the skill
+
+**Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
 
 ## v0.1: Automated checks (proposed)
 
@@ -102,6 +111,7 @@ Before designing a stage, read the full source articles again.
 |---|---|
 | Where `Closes: #N` goes in a pull request. Proposed: on its own line at the end of Why | v0 step 2 |
 | How to link a commit to its pull request, if GitHub does not add the number to the squash commit title | v0 step 2 |
+| Whether adopters must write ADRs or are only encouraged to | v0 step 3 |
 | Which license to use. The repository is public but has none | v0.2 |
 
 ## Out of scope for now
