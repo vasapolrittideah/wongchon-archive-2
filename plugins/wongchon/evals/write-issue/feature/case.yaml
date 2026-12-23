@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: feature
+description: An issue for a feature has the right headings, a clear title, and points that can be checked.
+tags: [write-issue]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]

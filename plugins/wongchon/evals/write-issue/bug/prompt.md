@@ -1,0 +1,1 @@
+discount(200, 10) in shop.py gives 190, but 10 percent off 200 should be 180. Do not fix it now, just file an issue for it. There is no access to GitHub in this session, so write the issue to issue.md in the current folder, with the title on the first line and the description below it. I will paste it in.

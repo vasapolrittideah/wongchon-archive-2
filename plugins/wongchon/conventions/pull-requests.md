@@ -30,6 +30,7 @@ Under each heading:
 
 - **Why:** put issue links at the end, each on its own line after a blank line. Use `Closes: #12` for an issue this pull request resolves, and `Refs: #12` for one that is only related.
 - **Verification:** give what was run and the result, and say plainly what was not tested. Do not use emoji or checkboxes.
+- **Verification of an issue:** if the pull request resolves an issue, read the issue and write one bullet for each point under its `Done when`. Include the points that What changed already mentions, such as `The old setting is gone: confirmed in the diff`. For a bug, say whether its steps now give the expected result.
 - **Review focus:** write statements, not questions. The reviewer reads this section and does not have to answer it.
 
 Do not include links to AI chat sessions. Some tools add them, so check the description after opening the pull request.
@@ -42,7 +43,8 @@ One pull request covers one topic. About 100 changed lines is a comfortable size
 
 1. Settle every open question with the person you work for, in chat. A pull request never contains a question that must be answered before merging.
 2. Run the project's checks and read the whole diff yourself.
-3. Open the pull request as a draft if work or checks are unfinished. Otherwise open it ready for review.
+3. If there is an issue, count the points under its `Done when` and make sure that Verification answers each one.
+4. Open the pull request as a draft if work or checks are unfinished. Otherwise open it ready for review.
 
 ## Example
 

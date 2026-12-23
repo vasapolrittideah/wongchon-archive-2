@@ -1,6 +1,6 @@
 # ADR-0015: Scope this repository's commits by topic
 
-Status: Accepted
+Status: Superseded by [ADR-0023](0023-list-only-the-scopes-that-recur.md)
 
 ## Context
 
