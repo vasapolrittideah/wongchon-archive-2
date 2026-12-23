@@ -1,4 +1,4 @@
-# 0006: Record decisions as ADRs
+# ADR-0006: Record decisions as ADRs
 
 Status: Accepted
 

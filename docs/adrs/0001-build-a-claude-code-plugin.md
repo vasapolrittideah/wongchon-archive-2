@@ -1,4 +1,4 @@
-# 0001: Build Wongchon as a Claude Code plugin
+# ADR-0001: Build Wongchon as a Claude Code plugin
 
 Status: Accepted
 

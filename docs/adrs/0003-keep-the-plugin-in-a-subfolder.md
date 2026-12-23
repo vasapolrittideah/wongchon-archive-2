@@ -1,4 +1,4 @@
-# 0003: Keep the plugin in a subfolder
+# ADR-0003: Keep the plugin in a subfolder
 
 Status: Accepted
 

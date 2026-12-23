@@ -1,4 +1,4 @@
-# 0002: Support GitHub only
+# ADR-0002: Support GitHub only
 
 Status: Accepted
 

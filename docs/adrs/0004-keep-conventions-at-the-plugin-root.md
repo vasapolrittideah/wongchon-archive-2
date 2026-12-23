@@ -1,4 +1,4 @@
-# 0004: Keep conventions in one flat folder at the plugin root
+# ADR-0004: Keep conventions in one flat folder at the plugin root
 
 Status: Accepted
 

@@ -1,4 +1,4 @@
-# 0005: Write the repository in English
+# ADR-0005: Write the repository in English
 
 Status: Accepted
 
