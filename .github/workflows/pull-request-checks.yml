@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: bash plugins/wongchon/scripts/check-pull-request.sh
+      - run: python3 plugins/wongchon/scripts/check_pull_request.py
         env:
           # Anyone can write these values. Passing them as variables keeps the shell from running them.
           PR_TITLE: ${{ github.event.pull_request.title }}

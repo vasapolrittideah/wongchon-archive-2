@@ -27,6 +27,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0017](docs/adrs/0017-let-agents-use-the-owners-github-account.md): Let agents use the owner's GitHub account
 - [ADR-0018](docs/adrs/0018-keep-running-evals-by-hand.md): Keep running evals by hand
 - [ADR-0019](docs/adrs/0019-affect-only-projects-that-use-wongchon.md): Affect only the projects that use Wongchon
+- [ADR-0020](docs/adrs/0020-write-the-scripts-in-python.md): Write the scripts in Python
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
