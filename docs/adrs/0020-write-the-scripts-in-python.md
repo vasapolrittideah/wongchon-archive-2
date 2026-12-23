@@ -15,9 +15,9 @@ The hook and CI share the rules for commits and branches, so their scripts need 
 
 ## Decision
 
-Write all the scripts in Python, using only its standard library.
+Write all the scripts and their tests in Python, using only its standard library.
 
-The project owner chose the recommended option, based on the tradeoffs above. No other reasons were given.
+The project owner chose the recommended option, based on the tradeoffs above, and asked for the tests to be in Python too. No other reasons were given.
 
 ## Consequences
 
