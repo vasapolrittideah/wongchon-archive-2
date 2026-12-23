@@ -4,8 +4,8 @@
 # Usage: PR_TITLE=... PR_BRANCH=... PR_BODY=... check-pull-request.sh [path to CLAUDE.md]
 #
 # Prints every problem and exits with 1 if there is any.
-# shellcheck source=plugins/wongchon/scripts/rules.sh
-source "$(dirname "${BASH_SOURCE[0]}")/rules.sh"
+# shellcheck source=plugins/wongchon/scripts/commit-and-branch-rules.sh
+source "$(dirname "${BASH_SOURCE[0]}")/commit-and-branch-rules.sh"
 
 # check_body < description
 check_body() {
