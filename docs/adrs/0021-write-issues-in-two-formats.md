@@ -31,6 +31,7 @@ For extra headings:
 - Every point under `Done when` can be checked. The `Verification` section of the pull request answers each of them.
 - The title says what and where, so that a reader understands it without opening the issue. Work is written as a command. A bug names the problem, not the fix.
 - A title has at most 72 characters and no prefix such as `feat:` or `[Bug]`.
+- One issue covers one problem, and its description stays up to date instead of leaving decisions in the comments.
 
 The project owner chose the recommended format and asked for titles that are not too short to understand. The project owner left out both extra headings. The reason for leaving out `Starting points` was not recorded.
 

@@ -106,8 +106,8 @@ Starts once v0 has been used on real work and the rules have settled.
 - [x] Research and present options for issues and labels on GitHub
 - [x] The project owner chooses
 - [x] Record the choices as ADRs
-- [ ] Write the conventions for issues and labels
-- [ ] Write the evals, then add the conventions to `git-workflow` or to a new skill
+- [x] Write the conventions for issues and labels
+- [x] Write the evals, then add the conventions to `git-workflow` or to a new skill
 - [ ] Set up this repository's own issues and labels to match
 
 **Done when:** the evals pass, and at least one issue in this repository follows the standards, has been closed by a pull request, and has passed human review.
