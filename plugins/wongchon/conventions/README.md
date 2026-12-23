@@ -6,10 +6,10 @@ Conventions describe what correct work looks like, such as the format of a commi
 
 | File | Covers | Used by | Status |
 |---|---|---|---|
-| `commits.md` | Commit messages | `git-workflow` | Planned |
-| `branches.md` | Branch names | `git-workflow` | Planned |
-| `pull-requests.md` | Pull request titles and descriptions | `git-workflow` | Planned |
-| `merging.md` | How changes reach `main` | `git-workflow` | Planned |
+| `commits.md` | Commit messages | `git-workflow` | In use |
+| `branches.md` | Branch names | `git-workflow` | In use |
+| `pull-requests.md` | Pull request titles and descriptions | `git-workflow` | In use |
+| `merging.md` | How changes reach `main` | `git-workflow` | In use |
 | `adrs.md` | Architecture Decision Records | Not named yet | Planned |
 
 ## Adding a convention
@@ -24,4 +24,6 @@ Conventions describe what correct work looks like, such as the format of a commi
    ```
 
    The extra leading `/` is required. It marks the path as absolute.
+
+   Claude Code then asks the user to approve the skill instead of each file.
 5. Add the file to the index above. Keep the rules in the file itself, not here.
