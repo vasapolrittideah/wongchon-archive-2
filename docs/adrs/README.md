@@ -45,3 +45,8 @@ Do not rewrite an accepted ADR. Write a new one, then change only the status of 
 - [ADR-0004](0004-keep-conventions-at-the-plugin-root.md): Keep conventions in one flat folder at the plugin root
 - [ADR-0005](0005-write-the-repository-in-english.md): Write the repository in English
 - [ADR-0006](0006-record-decisions-as-adrs.md): Record decisions as ADRs
+- [ADR-0007](0007-use-conventional-commits.md): Use Conventional Commits
+- [ADR-0008](0008-use-conventional-branch.md): Use Conventional Branch
+- [ADR-0009](0009-keep-the-details-in-the-pull-request.md): Keep the details in the pull request
+- [ADR-0010](0010-squash-merge-by-a-human.md): Squash merge, by a human only
+- [ADR-0011](0011-let-each-project-choose-its-language.md): Let each project choose its language

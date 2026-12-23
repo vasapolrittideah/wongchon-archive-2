@@ -14,6 +14,11 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0004](docs/adrs/0004-keep-conventions-at-the-plugin-root.md): Keep conventions in one flat folder at the plugin root (`plugins/wongchon/conventions/`)
 - [ADR-0005](docs/adrs/0005-write-the-repository-in-english.md): Write the repository in English (chat follows the language of the person)
 - [ADR-0006](docs/adrs/0006-record-decisions-as-adrs.md): Record decisions as ADRs
+- [ADR-0007](docs/adrs/0007-use-conventional-commits.md): Use Conventional Commits
+- [ADR-0008](docs/adrs/0008-use-conventional-branch.md): Use Conventional Branch
+- [ADR-0009](docs/adrs/0009-keep-the-details-in-the-pull-request.md): Keep the details in the pull request
+- [ADR-0010](docs/adrs/0010-squash-merge-by-a-human.md): Squash merge, by a human only
+- [ADR-0011](docs/adrs/0011-let-each-project-choose-its-language.md): Let each project choose its language
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -46,26 +51,27 @@ The rules are text that agents read and follow. Humans check them during review.
 
 - [x] Research and present options for commits, branches, pull requests, and merging
 - [x] The project owner chooses
-- [ ] Record the choices as ADRs
-- [ ] Write `commits.md`, `branches.md`, `pull-requests.md`, and `merging.md`
-- [ ] Write `skills/git-workflow/SKILL.md`, linking directly to every file
-- [ ] Point `CLAUDE.md` to the skill
-- [ ] Add `.github/pull_request_template.md`
-
-What was chosen:
-
-- **Commits:** Conventional Commits, with an imperative title of at most 72 characters.
-- **Branches:** Conventional Branch, such as `feat/git-workflow-skill`. Use `claude/` only when a tool sets the name.
-- **Pull requests:** a specific title in the commit format. Why, What changed, and Verification are always present. Impact, Tradeoffs, Review focus, and Screenshots are added only when relevant. Questions for the project owner are asked in chat, not in the pull request.
-- **Merging:** squash only, with the pull request title as the whole commit message. A human always merges.
+- [x] Record the choices as ADRs
+- [x] Write `commits.md`, `branches.md`, `pull-requests.md`, and `merging.md`
+- [x] Write `skills/git-workflow/SKILL.md`, linking directly to every file
+- [x] Point `CLAUDE.md` to the skill
+- [x] Add `.github/pull_request_template.md`
 
 **Done when:** at least one pull request in this repository follows all the standards and has passed human review.
 
-### Step 3: Write the ADR standard
+### Step 3: Add evals for skills
+
+- [ ] Record the rule as an ADR: every skill has at least three eval cases, written before the skill, and they run again whenever the skill or a convention it uses changes
+- [ ] Write evals for `git-workflow` that run with `claude plugin eval`, including the failures found while testing it by hand
+- [ ] Add the rule and the command to run the evals to `CLAUDE.md`
+
+**Done when:** the `git-workflow` evals pass, the report shows the difference the plugin makes, and a rule deliberately removed from a convention makes at least one case fail.
+
+### Step 4: Write the ADR standard
 
 - [ ] The project owner chooses whether adopters must write ADRs or are only encouraged to
 - [ ] Move the rules from `docs/adrs/README.md` to `conventions/adrs.md`, and keep only the index and a link there
-- [ ] Write a skill that helps record a decision, linking directly to `conventions/adrs.md`
+- [ ] Write evals for a skill that helps record a decision, then write the skill, linking directly to `conventions/adrs.md`
 - [ ] Point `CLAUDE.md` to the skill
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
@@ -76,6 +82,8 @@ Starts once v0 has been used on real work and the rules have settled.
 
 - [ ] Choose which rules must be enforced and which are left to human review
 - [ ] Add hooks and CI for rules a script can check, such as commit format and branch names
+- [ ] Run the evals in CI when a skill or convention changes. This needs an API key or token and costs money on every run
+- [ ] Add a hook that blocks AI agents from merging or pushing to `main`. Until then, only the text of the rules stops them
 - [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
@@ -83,6 +91,7 @@ Starts once v0 has been used on real work and the rules have settled.
 ## v0.2: Use in other projects (proposed)
 
 - [ ] An init command that adds the files that must live in the adopter's repository, such as the pull request template and CI
+- [ ] Have the init command add the permission for Wongchon's skills to the project's `.claude/settings.json`, so that adopters do not have to edit it themselves
 - [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
 - [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
 - [ ] Choose whether to ship the agent behavior rules to adopters
@@ -109,9 +118,7 @@ Before designing a stage, read the full source articles again.
 
 | Decision | Needed before |
 |---|---|
-| Where `Closes: #N` goes in a pull request. Proposed: on its own line at the end of Why | v0 step 2 |
-| How to link a commit to its pull request, if GitHub does not add the number to the squash commit title | v0 step 2 |
-| Whether adopters must write ADRs or are only encouraged to | v0 step 3 |
+| Whether adopters must write ADRs or are only encouraged to | v0 step 4 |
 | Which license to use. The repository is public but has none | v0.2 |
 
 ## Out of scope for now
