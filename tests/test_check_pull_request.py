@@ -168,6 +168,9 @@ class CheckPullRequestTest(unittest.TestCase):
         self.assert_fails('"## Verification" is empty', body=start + "## Verification\n")
         self.assert_fails('"## Impact" is empty', body=start + "## Impact\nNone.\n## Verification\na")
         self.assert_fails('"## Verification" is empty', body=start + "## Verification\n" + footer)
+        # GitHub sends descriptions edited in the browser with CRLF line endings.
+        crlf = (start + "## Verification\n" + footer).replace("\n", "\r\n")
+        self.assert_fails('"## Verification" is empty', body=crlf)
         with open(os.path.join(ROOT, ".github", "pull_request_template.md"), encoding="utf-8") as file:
             self.assert_fails('"## Why" is empty', body=file.read())
 
