@@ -129,6 +129,10 @@ Work:
 - [ ] Have the init command add the permission for Wongchon's skills to the project's `.claude/settings.json`, so that adopters do not have to edit it themselves
 - [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
 - [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
+- [ ] Choose which of these the init command also sets up, because the standards from v0.1 depend on them:
+  - The labels and milestones, which are kept on GitHub and not in files
+  - `GLOSSARY.md`, and the line in `CLAUDE.md` that loads it
+  - The list of commit scopes in `CLAUDE.md`, if the project wants to use scopes
 - [ ] Choose whether to ship the agent behavior rules to adopters
 - [ ] Trial the installation in at least one other project
 
