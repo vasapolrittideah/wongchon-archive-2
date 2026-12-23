@@ -1,106 +1,106 @@
 # Wongchon Roadmap
 
-Wongchon (วงจร) คือ Claude Code plugin ที่กำหนดมาตรฐานการพัฒนาซอฟต์แวร์แบบ AI-native ให้ทุกโปรเจกต์ที่นำไปใช้ ผู้ใช้กำหนด requirements ของตัวเอง AI agent ลงมือทำ และมนุษย์ตรวจและตัดสินใจ
+Wongchon (Thai: วงจร, "a repeating cycle") is a Claude Code plugin that gives every project that adopts it the same AI-native software development process. Adopters define their own requirements, AI agents do the work, and humans review and decide.
 
-เอกสารนี้บอกว่าจะทำอะไร ตามลำดับไหน และแต่ละขั้นถือว่าเสร็จเมื่อไร
+This document says what will be built, in what order, and when each step counts as done.
 
-**สถานะ:** กำลังวางแผน ยังไม่เริ่ม v0
+**Status:** planning. v0 has not started.
 
-## สิ่งที่ตกลงแล้ว
+## Settled decisions
 
-- เป็น Claude Code plugin
-- ใช้ GitHub อย่างเดียว
-- ใช้ Wongchon พัฒนาตัวเอง (dogfooding)
-- plugin อยู่ใน `plugins/wongchon/` แยกจากไฟล์ที่ใช้พัฒนา repo นี้
-- มาตรฐานอยู่ใน `plugins/wongchon/conventions/` ไม่มีโฟลเดอร์ย่อย และมี `README.md`
+- Wongchon is a Claude Code plugin.
+- It supports GitHub only.
+- Wongchon is developed with Wongchon (dogfooding).
+- The plugin lives in `plugins/wongchon/`, separate from the files used to develop this repository.
+- The standards live in `plugins/wongchon/conventions/`, with no subfolders and with a `README.md`.
+- Everything written to the repository is in English, including commits and pull requests. Chat with the project owner is in Thai.
 
-## ภาพรวม
+## Overview
 
-| เวอร์ชัน | เป้าหมาย | สถานะ |
+| Version | Goal | Status |
 |---|---|---|
-| v0 | มีมาตรฐาน Git ที่ repo นี้ใช้จริง | ถัดไป |
-| v0.1 | ตรวจมาตรฐานอัตโนมัติ | ข้อเสนอ |
-| v0.2 | โปรเจกต์อื่นติดตั้งใช้ได้ | ข้อเสนอ |
-| หลังจากนั้น | ครอบคลุมทั้งวงจร SDLC | ข้อเสนอ |
+| v0 | Git standards that this repository follows itself | Next |
+| v0.1 | Automated checks for the standards | Proposed |
+| v0.2 | Other projects can install and use Wongchon | Proposed |
+| Later | The full SDLC is covered | Proposed |
 
-รายการที่เป็นข้อเสนอเปลี่ยนได้ และต้องตกลงกันอีกครั้งก่อนเริ่ม
+Proposed items can change and must be agreed again before work on them starts.
 
-## v0: มาตรฐาน Git
+## v0: Git standards
 
-กฎเป็นข้อความที่ agent อ่านและทำตาม มนุษย์ตรวจตอนรีวิว ยังไม่มีการบังคับอัตโนมัติ
+The rules are text that agents read and follow. Humans check them during review. Nothing is enforced automatically yet.
 
-### ขั้นที่ 1: วางโครง
+### Step 1: Set up the structure
 
-- [ ] สร้าง `.claude-plugin/marketplace.json` และ `plugins/wongchon/.claude-plugin/plugin.json`
-- [ ] เขียนกฎพฤติกรรม agent ใน `.claude/CLAUDE.md` (มีผลเฉพาะ repo นี้)
-- [ ] เขียน `conventions/README.md` เป็นสารบัญ: แต่ละไฟล์คุมเรื่องอะไร skill ไหนใช้ และเพิ่มไฟล์ใหม่อย่างไร
-- [ ] บันทึกสิ่งที่ตกลงแล้วใน `docs/decisions/`
-- [ ] เขียน `README.md` ของ repo
-- [ ] ทดสอบว่า skill อ่านไฟล์ใน `conventions/` ได้หลังติดตั้ง plugin
+- [ ] Create `.claude-plugin/marketplace.json` and `plugins/wongchon/.claude-plugin/plugin.json`
+- [ ] Write the agent behavior rules in `.claude/CLAUDE.md` (they apply to this repository only)
+- [ ] Write `conventions/README.md` as an index: what each file covers, which skills use it, and how to add a file
+- [ ] Record the settled decisions in `docs/decisions/`
+- [ ] Write the repository `README.md`
+- [ ] Test that a skill can read files in `conventions/` after the plugin is installed
 
-**เสร็จเมื่อ:** `claude plugin validate` ผ่าน และมีผลทดสอบการอ่านไฟล์ให้ตรวจ ถ้าอ่านไม่ได้ ให้หยุดและกลับมาเลือกตำแหน่งของ `conventions/` ใหม่
+**Done when:** `claude plugin validate` passes and the file-reading test result is available for review. If the skill cannot read the files, stop and choose a new location for `conventions/`.
 
-### ขั้นที่ 2: เนื้อหามาตรฐาน
+### Step 2: Write the standards
 
-- [ ] Research และเสนอทางเลือกของ commit, branch, PR และ merge
-- [ ] เจ้าของโปรเจกต์เลือก
-- [ ] เขียน `commits.md`, `branches.md`, `pull-requests.md` และ `merging.md`
-- [ ] เขียน `skills/git-workflow/SKILL.md` ที่ลิงก์ตรงไปยังทุกไฟล์
-- [ ] ให้ `.claude/CLAUDE.md` ชี้ไปที่ skill
-- [ ] เพิ่ม `.github/pull_request_template.md`
+- [ ] Research and present options for commits, branches, pull requests, and merging
+- [ ] The project owner chooses
+- [ ] Write `commits.md`, `branches.md`, `pull-requests.md`, and `merging.md`
+- [ ] Write `skills/git-workflow/SKILL.md`, linking directly to every file
+- [ ] Point `.claude/CLAUDE.md` to the skill
+- [ ] Add `.github/pull_request_template.md`
 
-**เสร็จเมื่อ:** มี PR ของ repo นี้อย่างน้อยหนึ่งอันที่ทำตามมาตรฐานครบ และผ่านการรีวิวโดยมนุษย์
+**Done when:** at least one pull request in this repository follows all the standards and has passed human review.
 
-## v0.1: ตรวจอัตโนมัติ (ข้อเสนอ)
+## v0.1: Automated checks (proposed)
 
-เริ่มหลังใช้ v0 กับงานจริงจนกฎลงตัว
+Starts once v0 has been used on real work and the rules have settled.
 
-- [ ] เลือกว่ากฎข้อไหนต้องบังคับ และข้อไหนให้มนุษย์ตรวจ
-- [ ] เพิ่ม hook และ CI สำหรับกฎที่ตรวจด้วยสคริปต์ได้ เช่น รูปแบบ commit และชื่อ branch
-- [ ] พัฒนา repo นี้ด้วยเวอร์ชันที่ release แล้ว เพื่อไม่ให้ hook ที่กำลังแก้มาบล็อกงานของตัวเอง
+- [ ] Choose which rules must be enforced and which are left to human review
+- [ ] Add hooks and CI for rules a script can check, such as commit format and branch names
+- [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
 
-**เสร็จเมื่อ:** งานที่ผิดกฎถูกบล็อกพร้อมบอกวิธีแก้ และงานที่ถูกกฎผ่านได้
+**Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
 
-## v0.2: ใช้กับโปรเจกต์อื่น (ข้อเสนอ)
+## v0.2: Use in other projects (proposed)
 
-- [ ] คำสั่ง init ที่วางไฟล์ซึ่งต้องอยู่ใน repo ของผู้ใช้ เช่น PR template และ CI
-- [ ] ถามเฉพาะสิ่งที่ Wongchon ตัดสินใจแทนไม่ได้ เช่น ใครมีสิทธิ์อนุมัติ ส่วนไหนเสี่ยงสูง และคำสั่งรันเทสต์
-- [ ] เลือกว่าจะส่งกฎพฤติกรรม agent ให้ผู้ใช้ด้วยหรือไม่
-- [ ] ทดลองติดตั้งกับโปรเจกต์อื่นอย่างน้อยหนึ่งโปรเจกต์
+- [ ] An init command that adds the files that must live in the adopter's repository, such as the pull request template and CI
+- [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
+- [ ] Choose whether to ship the agent behavior rules to adopters
+- [ ] Trial the installation in at least one other project
 
-**เสร็จเมื่อ:** โปรเจกต์อื่นติดตั้งและทำงานตามมาตรฐานได้โดยไม่ต้องแก้ไฟล์ของ Wongchon เอง
+**Done when:** another project can install Wongchon and follow the standards without editing Wongchon's own files.
 
-## หลังจากนั้น: ทั้งวงจร SDLC (ข้อเสนอ)
+## Later: the full SDLC (proposed)
 
-ทำทีละขั้น และเลือกลำดับตามจุดที่งานติดนานที่สุด
+Stages are added one at a time, starting where work waits longest.
 
-| ขั้น | AI agent ทำ | มนุษย์ตรวจ |
+| Stage | AI agent | Human |
 |---|---|---|
-| Plan | ร่าง `intent.md` | รับหรือปิด |
-| Design | เขียน `spec.md` | อนุมัติ spec |
-| Build | เขียน `plan.md` แล้วเขียนโค้ดและเทสต์ | อนุมัติแผน |
-| Test | รันเทสต์และแก้จนผ่าน | ดูหลักฐาน |
-| Deploy | เปิดและรีวิว PR | อนุมัติ merge และ release |
-| Maintain | วิเคราะห์ปัญหาแล้วเขียน `intent.md` ใหม่ | เลือกว่าจะแก้อะไร |
+| Plan | Drafts `intent.md` | Accepts or closes it |
+| Design | Writes `spec.md` | Approves the spec |
+| Build | Writes `plan.md`, then the code and tests | Approves the plan |
+| Test | Runs the tests and fixes failures | Reviews the evidence |
+| Deploy | Opens and reviews pull requests | Approves the merge and release |
+| Maintain | Diagnoses problems and writes a new `intent.md` | Chooses what to fix |
 
-ก่อนออกแบบแต่ละขั้น ให้อ่านบทความต้นทางฉบับเต็มอีกครั้ง
+Before designing a stage, read the full source articles again.
 
-## เรื่องที่ยังต้องตัดสินใจ
+## Open decisions
 
-| เรื่อง | ต้องตอบก่อน |
+| Decision | Needed before |
 |---|---|
-| รับกฎพฤติกรรม agent ทั้ง 7 ข้อหรือไม่ รวมถึงข้อยกเว้นว่าเรื่องเล็กที่แก้กลับง่าย agent เลือกเองได้ | v0 ขั้นที่ 1 |
-| รูปแบบ commit, ชื่อ branch, PR และวิธี merge | v0 ขั้นที่ 2 |
-| ยกเว้นชื่อ branch `claude/*` ที่เครื่องมือสร้างให้หรือไม่ | v0 ขั้นที่ 2 |
-| ภาษาที่ใช้ใน commit, PR และไฟล์ที่ส่งให้ผู้ใช้ | v0 ขั้นที่ 2 |
+| Whether to adopt all seven proposed agent behavior rules, including the exception that lets agents decide small, easily reversed details themselves | v0 step 1 |
+| Commit format, branch names, pull request format, and merge method | v0 step 2 |
+| Whether tool-generated `claude/*` branch names are exempt from the branch rules | v0 step 2 |
 
-## ไม่ทำในตอนนี้
+## Out of scope for now
 
-- รองรับ AI agent อื่นนอกจาก Claude Code
-- รองรับ GitLab, Bitbucket หรือบริการอื่นนอกจาก GitHub
-- กฎเฉพาะภาษาหรือ framework ซึ่งควรอยู่ใน repo ของผู้ใช้
+- AI agents other than Claude Code
+- GitLab, Bitbucket, or any host other than GitHub
+- Rules for a specific language or framework, which belong in the adopter's repository
 
-## อ้างอิง
+## References
 
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 - [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
