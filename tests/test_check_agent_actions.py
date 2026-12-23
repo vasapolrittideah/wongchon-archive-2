@@ -225,6 +225,7 @@ class CheckAgentActionsTest(unittest.TestCase):
         self.warns("claude/bright-fox", "git push -u origin claude/bright-fox")
         self.allows(
             "git switch -c feat/b origin/main",
+            "git switch -c main origin/main",
             "git push -u origin feat/a",
             "git push origin claude/old",
             "git push origin --delete claude/new",
