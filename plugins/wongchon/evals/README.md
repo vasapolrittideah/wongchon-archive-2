@@ -11,8 +11,8 @@ claude plugin eval . --scaffold --allow-tools Bash Write Edit --concurrency 6 --
 ```
 
 - Every case must score 1.0. The command exits with 1 if any case scores lower.
-- Each case runs three times with the plugin and three times without it. Every run is a paid model call. The six `git-workflow` cases cost about $3 at list price.
-- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All six cases then cost about $0.15. Add `--case <name>` to run only one.
+- Each case runs three times with the plugin and three times without it. Every run is a paid model call. A full run of the ten cases costs about $5 at list price. Add `--tag <skill>` to run the cases of one skill.
+- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All ten cases then cost about $0.20. Add `--case <name>` to run only one.
 - Before opening the pull request, run the full command on the default model. Report the result and the model.
 - On Linux, install `bubblewrap` and `socat` first.
 
@@ -24,7 +24,8 @@ Results depend on the model. In December 2026, Claude Haiku 4.5 did not use the 
 2. Write the request the way a user would. Do not mention the skill.
 3. Prefer graders that check a pattern in a file or a tool call. Use an `llm` grader only for what a pattern cannot judge.
 4. Accept every correct way to do something. For example, a branch can be created with `git switch -c` or `git checkout -b`, and its name can be in a variable.
-5. Add a `skill-used` grader, which shows whether the agent picked up the skill.
+5. Make the project in the fixture realistic. If the right next step is impossible there, the agent looks for another one and the case fails for the wrong reason.
+6. Add a `skill-used` grader, which shows whether the agent picked up the skill. Leave it out when the agent should not need the skill.
 
 A case that also passes without the plugin is still useful as a guard, but it does not show that the skill makes a difference.
 
