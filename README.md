@@ -20,10 +20,14 @@ Early development. See the [roadmap](ROADMAP.md) for what comes next.
 
 ## Install
 
+Run these in the folder of the project that will use Wongchon:
+
 ```bash
-claude plugin marketplace add vasapolrittideah/wongchon
-claude plugin install wongchon@wongchon
+claude plugin marketplace add vasapolrittideah/wongchon --scope project
+claude plugin install wongchon@wongchon --scope project
 ```
+
+This enables Wongchon in that project only. Commit the changed `.claude/settings.json` to share it with your team.
 
 Claude uses the skills by itself when they apply. Claude Code asks you to approve a skill first. To approve it in advance, which you need for non-interactive runs, add this to the project's `.claude/settings.json`. It takes effect once you have trusted the folder in Claude Code:
 
@@ -50,10 +54,18 @@ claude plugin validate --strict .
 claude plugin validate --strict plugins/wongchon
 ```
 
+Test the scripts after a change:
+
+```bash
+bash tests/check-pull-request.test.sh
+```
+
 | Path | Contents |
 |---|---|
 | `plugins/wongchon/` | The plugin. Only this folder is shipped to adopters |
 | `plugins/wongchon/conventions/` | The standards |
+| `plugins/wongchon/scripts/` | Checks for the rules that a script can check |
+| `tests/` | Tests for the scripts |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
 | `CLAUDE.md` | Rules for AI agents that work on this repository |
 
