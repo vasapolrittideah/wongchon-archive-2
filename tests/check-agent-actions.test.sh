@@ -1,5 +1,5 @@
 #!/bin/bash
-# Tests for plugins/wongchon/scripts/check-agent-actions.sh
+# Tests for plugins/wongchon/scripts/check_agent_actions.py
 # shellcheck disable=SC2016
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
 scripts=$PWD/plugins/wongchon/scripts
@@ -30,7 +30,7 @@ passed=0 failed=0
 # run <block|warn|allow> <text in the message> <name> <hook input>
 run() {
   local output status got
-  output=$(printf '%s' "$4" | bash "$scripts/check-agent-actions.sh" 2>&1)
+  output=$(printf '%s' "$4" | python3 "$scripts/check_agent_actions.py" 2>&1)
   status=$?
   case $status in 0) got=allow; [[ $output == *additionalContext* ]] && got=warn ;; 2) got=block ;; *) got="exit $status" ;; esac
   if [[ $got == "$1" && $output == *"$2"* && ( $got != allow || -z $output ) ]]; then passed=$((passed + 1)); else
@@ -188,6 +188,8 @@ mcp allow '' mcp__github__pull_request_review_write '{"method": "create", "event
 mcp allow '' mcp__github__pull_request_read '{"method": "get"}'
 mcp allow '' mcp__github__create_pull_request '{"base": "main", "head": "feat/a"}'
 mcp allow '' mcp__sheets__merge_cells '{}'
+mcp allow '' mcp__github__get_pull_request_merge_status '{}'
+mcp allow '' mcp__github__disable_pull_request_auto_merge '{}'
 run block 'human merges' PowerShell '{"tool_name": "PowerShell", "tool_input": {"command": "gh pr merge 5"}}'
 run allow '' Read '{"tool_name": "Read", "tool_input": {"file_path": "/a"}}'
 

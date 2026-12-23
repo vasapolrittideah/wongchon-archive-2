@@ -1,8 +1,8 @@
 #!/bin/bash
-# Tests for plugins/wongchon/scripts/check-pull-request.sh
+# Tests for plugins/wongchon/scripts/check_pull_request.py
 # shellcheck disable=SC2016
 cd "$(dirname "${BASH_SOURCE[0]}")/.." || exit 1
-script=plugins/wongchon/scripts/check-pull-request.sh
+script=plugins/wongchon/scripts/check_pull_request.py
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 printf '# Shop\n\n## Commit scopes\n\n- `git`: branches\n- `adrs`: decisions\n\n## Other\n\n- `other`: not a scope\n' > "$tmp/scopes.md"
@@ -16,7 +16,7 @@ passed=0 failed=0
 # run <expected: pass, or text in the message> <name> <title> <branch> <body> [CLAUDE.md]
 run() {
   local expected=$1 name=$2 output status ok=no
-  output=$(PR_TITLE=$3 PR_BRANCH=$4 PR_BODY=$5 bash "$script" "${6:-$tmp/scopes.md}" 2>&1)
+  output=$(PR_TITLE=$3 PR_BRANCH=$4 PR_BODY=$5 python3 "$script" "${6:-$tmp/scopes.md}" 2>&1)
   status=$?
   if [[ $expected == pass ]]; then
     [[ $status -eq 0 ]] && ok=yes
@@ -80,7 +80,7 @@ body 'AI chat' 'session link' "$good_body"$'\nhttps://claude.ai/code/session_01A
 body 'AI chat' 'shared chat' "$good_body"$'\nhttps://chatgpt.com/share/abc\n'
 
 # Every problem is reported at once.
-output=$(PR_TITLE='Bad' PR_BRANCH='bad' PR_BODY='' bash "$script" "$tmp/scopes.md" 2>&1)
+output=$(PR_TITLE='Bad' PR_BRANCH='bad' PR_BODY='' python3 "$script" "$tmp/scopes.md" 2>&1)
 if [[ $output == *format* && $output == *branch* && $output == *'"## Why"'* ]]; then passed=$((passed + 1)); else
   failed=$((failed + 1)); printf 'FAILED: reports every problem\n%s\n' "$output"; fi
 if [[ -e $tmp/injected ]]; then failed=$((failed + 1)); echo 'FAILED: ran code from a title'; fi
