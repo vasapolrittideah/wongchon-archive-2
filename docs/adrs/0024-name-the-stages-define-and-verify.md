@@ -17,7 +17,10 @@ No stage has been built yet, so no skill, file, or convention uses the names.
 
 Name the stages Define, Design, Build, Verify, Deploy, and Maintain. Only the names change, not the work in each stage.
 
-The project owner chose this because the old names were likely to be confused with artifacts such as the intent, the spec, and the plan.
+The project owner chose this for two reasons:
+
+- The old names were likely to be confused with artifacts such as the intent, the spec, and the plan.
+- `test` is also a commit type. With the stage as the scope, a commit that adds tests for it would start with `test(test):`, which does not make sense. With the new name, it starts with `test(verify):`.
 
 ## Consequences
 
