@@ -4,7 +4,7 @@ Wongchon (Thai: วงจร, "a repeating cycle") is a Claude Code plugin that 
 
 This document says what will be built, in what order, and when each step counts as done.
 
-**Status:** v0 is complete. v0.1 is next, and its scope has to be agreed before work starts.
+**Status:** v0 and v0.1 are complete. v0.2 is next, and its scope has to be agreed before work starts.
 
 ## Settled decisions
 
@@ -33,6 +33,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - [ADR-0025](docs/adrs/0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
 - [ADR-0026](docs/adrs/0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
+- [ADR-0027](docs/adrs/0027-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -40,8 +41,8 @@ This document says what will be built, in what order, and when each step counts 
 | Version | Goal | Status |
 |---|---|---|
 | v0 | Git and ADR standards that this repository follows itself | Done |
-| v0.1 | Automated checks for the standards, and standards for issues, labels, and the glossary | Next, proposed |
-| v0.2 | Other projects can install and use Wongchon | Proposed |
+| v0.1 | Automated checks for the standards, and standards for issues, labels, and the glossary | Done |
+| v0.2 | Other projects can install and use Wongchon | Next, proposed |
 | Later | The full SDLC is covered | Proposed |
 
 Proposed items can change and must be agreed again before work on them starts.
@@ -90,7 +91,7 @@ The rules are text that agents read and follow. Humans check them during review.
 
 **Done when:** the rules exist only in `conventions/adrs.md`, and an ADR in this repository has been written with the skill and has passed human review.
 
-## v0.1: Automated checks, issue standards, and glossary (proposed)
+## v0.1: Automated checks, issue standards, and glossary
 
 ### Step 1: Add automated checks
 
@@ -100,7 +101,7 @@ Starts once v0 has been used on real work and the rules have settled.
 - [x] Add hooks and CI for rules a script can check, such as commit format and branch names
 - [x] Create the ruleset for `main`: require a pull request, squash merging, and passing checks. A repository admin has to do this
 - [x] Add a hook that blocks AI agents from merging or pushing to `main`
-- [ ] Develop this repository with a released version of the plugin, so that a hook being edited cannot block its own fix
+- [x] Run the hook from `main` when developing this repository, so that a hook being edited cannot block its own fix
 
 **Done when:** work that breaks a rule is blocked with a message that explains the fix, and work that follows the rules passes.
 
