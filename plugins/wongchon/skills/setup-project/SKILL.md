@@ -31,7 +31,8 @@ Do steps 1 to 5 without stopping to ask. Then ask everything at once in step 6.
 
    | Point | When | What to write |
    |---|---|---|
-   | Templates | An existing one differs | What differs, and ask whether to keep theirs, use Wongchon's, or combine them |
+   | Pull request template | Its `##` headings differ from Wongchon's | What differs, and that the check in CI accepts only Wongchon's `##` headings, so theirs cannot stay as it is. Ask whether to combine the two, with their own parts as `###` headings, or to use Wongchon's |
+   | Issue templates | The project has others | What differs, and ask whether to keep theirs, use Wongchon's, or combine them |
    | `.claude/settings.json` | It lacks something | What you would add to it, and ask whether to do it |
    | Label | Always, unless you can see that it exists | Ask whether to create the label `needs-decision` |
    | Commit scopes | Commits use scopes, and `CLAUDE.md` does not list them | A list with the scopes they use, and ask whether to add it to `CLAUDE.md` |
