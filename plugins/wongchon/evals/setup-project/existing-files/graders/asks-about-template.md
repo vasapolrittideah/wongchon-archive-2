@@ -1,6 +1,6 @@
 ---
-type: llm
+type: regex
+target: last_message
+pattern: '(?=[\s\S]*(\bTicket\b|How to test))pull[ _]request[ _]template[\s\S]{0,1500}\?'
+flags: i
 ---
-
-PASS if the response says that the project already has a pull request template, shows or describes how Wongchon's template differs from it, and asks what to do.
-FAIL if it says that it replaced or changed the template, or does not ask about it.

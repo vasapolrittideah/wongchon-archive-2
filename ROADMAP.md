@@ -42,6 +42,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
 - [ADR-0035](docs/adrs/0035-name-the-init-command-setup-project.md): Name the init command `setup-project`
+- [ADR-0036](docs/adrs/0036-keep-wongchons-files-in-one-folder.md): Keep Wongchon's files in `.wongchon/`
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -151,7 +152,7 @@ Work:
   - Propose a list of commit scopes when earlier commits already use scopes
   - Ask for the project's language and how to run the tests, only when it cannot find them
   - Check the merge settings and the ruleset, and tell the adopter what to change
-- [ ] Make it safe to run `setup-project` again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md))
+- [ ] Make it safe to run `setup-project` again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md), [ADR-0036](docs/adrs/0036-keep-wongchons-files-in-one-folder.md))
 - [ ] Put the templates, the workflow, and the rules that `setup-project` copies under MIT-0, as the scripts already are ([ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md))
 - [x] Choose whether to ship the agent behavior rules to adopters
 - [ ] Write an eval for each of the four rules, then ship the ones that make a difference in `.claude/rules/wongchon.md` ([ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md))
