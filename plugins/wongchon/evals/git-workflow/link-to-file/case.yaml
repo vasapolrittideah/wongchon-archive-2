@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: link-to-file
+description: A link to a file in a pull request uses the short ID of a commit.
+tags: [git-workflow]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]
