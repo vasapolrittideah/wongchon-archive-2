@@ -14,11 +14,13 @@ Early development. See the [roadmap](ROADMAP.md) for what comes next.
 | `write-issue` | Gives AI agents one standard for issues and their labels |
 | `record-decision` | Records decisions that later work depends on as ADRs |
 | `define-term` | Keeps a glossary, so that people and AI agents use the same words |
+| `setup-project` | Adds the files that a project needs to use Wongchon, and updates them later. Only a person starts it |
 
 ## Requirements
 
 - [Claude Code](https://code.claude.com/docs)
 - A project hosted on GitHub
+- [Python 3](https://www.python.org/downloads/), for the hook and the checks
 
 ## Install
 
@@ -29,17 +31,22 @@ claude plugin marketplace add vasapolrittideah/wongchon --scope project
 claude plugin install wongchon@wongchon --scope project
 ```
 
-This enables Wongchon in that project only. Commit the changed `.claude/settings.json` to share it with your team.
+This enables Wongchon in that project only. Then start Claude Code in that folder and set up the project:
 
-Claude uses the skills by itself when they apply. Claude Code asks you to approve a skill first. To approve it in advance, which you need for non-interactive runs, add this to the project's `.claude/settings.json`. It takes effect once you have trusted the folder in Claude Code:
-
-```json
-{
-  "permissions": {
-    "allow": ["Skill(wongchon:git-workflow)", "Skill(wongchon:write-issue)", "Skill(wongchon:record-decision)", "Skill(wongchon:define-term)"]
-  }
-}
+```text
+/wongchon:setup-project
 ```
+
+It works on a branch, so that you can review everything before it is merged:
+
+- It adds the scripts and the CI workflow of Wongchon, and templates for pull requests and issues.
+- It proposes the changes to `.claude/settings.json`: a hook that stops AI agents from merging, and the permission to use the skills without asking each time.
+- It asks what it cannot find in the project, and says which settings a person has to change on GitHub.
+
+Run it again after an update of the plugin. It replaces the files in `.wongchon/` and the workflow `wongchon.yml`, and asks before it changes a file of yours.
+
+- **Your team:** the committed `.claude/settings.json` turns the plugin on, but does not download it. Everyone runs `claude plugin install wongchon@wongchon --scope project` once in their own copy.
+- **Claude Code cloud sessions:** these run the hook, but do not install the plugin from the repository. To have the skills there, add the plugin to your claude.ai account.
 
 ## Develop
 
@@ -80,6 +87,7 @@ The hook is off on a branch that does not have `.claude/settings.json`, such as 
 | `plugins/wongchon/` | The plugin. Only this folder is shipped to adopters |
 | `plugins/wongchon/conventions/` | The standards |
 | `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
+| `plugins/wongchon/templates/` | The files that `setup-project` adds to a project |
 | `tests/` | Tests for the scripts |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
 | `GLOSSARY.md` | What the words in this repository mean |
@@ -97,6 +105,7 @@ Wongchon builds on two articles from Anthropic:
 | Files | License |
 |---|---|
 | `plugins/wongchon/scripts/` | [MIT-0](plugins/wongchon/scripts/LICENSE) |
+| `plugins/wongchon/templates/` | [MIT-0](plugins/wongchon/templates/LICENSE) |
 | Everything else | [MIT](LICENSE) |
 
-The scripts are meant to be copied into the repositories of adopters. MIT-0 is MIT without the condition to keep the copyright notice and the license text.
+The scripts and the templates are meant to be copied into the repositories of adopters. MIT-0 is MIT without the condition to keep the copyright notice and the license text.

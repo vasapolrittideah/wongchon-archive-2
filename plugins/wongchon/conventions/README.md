@@ -6,10 +6,10 @@ Conventions describe what correct work looks like, such as the format of a commi
 
 | File | Covers | Used by | Status |
 |---|---|---|---|
-| `commits.md` | Commit messages | `git-workflow` | In use |
+| `commits.md` | Commit messages | `git-workflow`, `setup-project` | In use |
 | `branches.md` | Branch names | `git-workflow` | In use |
 | `pull-requests.md` | Pull request titles and descriptions | `git-workflow` | In use |
-| `merging.md` | How changes reach `main` | `git-workflow` | In use |
+| `merging.md` | How changes reach `main` | `git-workflow`, `setup-project` | In use |
 | `issues.md` | Issues, their types, and their labels | `write-issue` | In use |
 | `adrs.md` | Architecture Decision Records | `record-decision` | In use |
 | `glossary.md` | The words a project uses and what they mean | `define-term` | In use |
