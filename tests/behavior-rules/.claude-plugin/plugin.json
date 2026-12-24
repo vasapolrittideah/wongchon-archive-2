@@ -1,0 +1,5 @@
+{
+  "name": "behavior-rules",
+  "version": "0.0.1",
+  "description": "Test only. Gives an agent the behavior rules that Wongchon may ship, to measure what they change"
+}

@@ -2,3 +2,5 @@
 plugins/wongchon/evals/results/
 
 __pycache__/
+
+tests/behavior-rules/evals/results/

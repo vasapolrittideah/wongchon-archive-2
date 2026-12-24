@@ -89,6 +89,7 @@ The hook is off on a branch that does not have `.claude/settings.json`, such as 
 | `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
 | `plugins/wongchon/templates/` | The files that `setup-project` adds to a project |
 | `tests/` | Tests for the scripts |
+| `tests/behavior-rules/` | Evals that measure what the agent behavior rules change |
 | `trials/` | Repositories for trying out Wongchon, as Git submodules. Each one shows the commit of the last finished trial |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
 | `GLOSSARY.md` | What the words in this repository mean |
