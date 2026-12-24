@@ -23,6 +23,9 @@ jobs:
           PR_TITLE: ${{ github.event.pull_request.title }}
           PR_BRANCH: ${{ github.event.pull_request.head.ref }}
           PR_BODY: ${{ github.event.pull_request.body }}
+      - run: python3 plugins/wongchon/scripts/check_adrs.py
+        # Report these problems too when the pull request itself breaks a rule.
+        if: always()
 
   tests:
     name: Script tests
