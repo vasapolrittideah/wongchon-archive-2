@@ -32,6 +32,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0023](docs/adrs/0023-list-only-the-scopes-that-recur.md): List only the commit scopes that recur in this repository
 - [ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - [ADR-0025](docs/adrs/0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
+- [ADR-0026](docs/adrs/0026-check-markdown-with-rumdl.md): Check and format Markdown with rumdl
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview

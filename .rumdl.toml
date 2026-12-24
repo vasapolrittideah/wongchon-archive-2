@@ -1,0 +1,6 @@
+# Rules: https://rumdl.dev/rules/
+[global]
+disable = [
+  "MD013", # Paragraphs are one long line each.
+  "MD041", # Issue templates and eval files do not start with a heading.
+]
