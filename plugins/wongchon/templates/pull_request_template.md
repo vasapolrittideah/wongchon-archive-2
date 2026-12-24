@@ -19,4 +19,4 @@ Delete every comment before asking for review.
 
 ## Verification
 
-<!-- What was run and the result, and what was not tested. -->
+<!-- Start every bullet with **Failed:**, **Not tested:**, or **Passed:**, in this order. Say what was run and the result. -->

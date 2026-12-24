@@ -37,11 +37,11 @@ The project owner gives these permissions for every session. Do not ask for them
 
 ## Commit scopes
 
-- `git`: the rules for branches, commits, pull requests, and merging
+- `forge`: the rules for branches, commits, pull requests, merging, issues, labels, and milestones, on any hosting platform
 - `checks`: the hook and the checks in CI
 - `roadmap`: `ROADMAP.md`
 
-Choose the scope by the topic of the change, not by the folder. A change to the commit rules, with its evals and its ADR, is `git`. Leave the scope out for everything else. Propose a new scope only when changes to its topic keep coming back.
+Choose the scope by the topic of the change, not by the folder. A change to the commit rules, with its evals and its ADR, is `forge`. Leave the scope out for everything else. Propose a new scope only when changes to its topic keep coming back.
 
 ## Skills
 
