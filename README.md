@@ -91,3 +91,12 @@ Wongchon builds on two articles from Anthropic:
 
 - [The AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 - [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+
+## License
+
+| Files | License |
+|---|---|
+| `plugins/wongchon/scripts/` | [MIT-0](plugins/wongchon/scripts/LICENSE) |
+| Everything else | [MIT](LICENSE) |
+
+The scripts are meant to be copied into the repositories of adopters. MIT-0 is MIT without the condition to keep the copyright notice and the license text.
