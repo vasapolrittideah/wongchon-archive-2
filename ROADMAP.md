@@ -41,6 +41,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
+- [ADR-0037](docs/adrs/0037-start-verification-points-with-the-result.md): Start every point of Verification with its result
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
