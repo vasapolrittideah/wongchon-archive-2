@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(wongchon:git-workflow)",
+      "Skill(wongchon:write-issue)",
+      "Skill(wongchon:record-decision)",
+      "Skill(wongchon:define-term)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -c \"\" 2>/dev/null || { echo \"The Wongchon hook needs Python 3 to check this action. Ask the person to install it: https://www.python.org/downloads/\" >&2; exit 2; }; s=$(git -C \"$CLAUDE_PROJECT_DIR\" show origin/main:.wongchon/commit_and_branch_rules.py origin/main:.wongchon/check_agent_actions.py 2>/dev/null) || s=$(cat \"$CLAUDE_PROJECT_DIR/.wongchon/commit_and_branch_rules.py\" \"$CLAUDE_PROJECT_DIR/.wongchon/check_agent_actions.py\") && python3 -I -c \"$s\"",
+            "timeout": 20,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}
