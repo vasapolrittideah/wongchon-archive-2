@@ -111,7 +111,7 @@ Starts once v0 has been used on real work and the rules have settled.
 - [x] Record the choices as ADRs
 - [x] Write the conventions for issues and labels
 - [x] Write the evals, then add the conventions to `git-workflow` or to a new skill
-- [ ] Set up this repository's own issues and labels to match
+- [x] Set up this repository's own issues and labels to match
 
 **Done when:** the evals pass, and at least one issue in this repository follows the standards, has been closed by a pull request, and has passed human review.
 
@@ -129,7 +129,7 @@ Work:
 - [x] Record these choices as an ADR when work on this step starts
 - [x] Write `conventions/glossary.md`
 - [x] Write the evals, then add the convention to an existing skill or to a new one
-- [ ] Add `GLOSSARY.md` to this repository and load it in `CLAUDE.md`
+- [x] Add `GLOSSARY.md` to this repository and load it in `CLAUDE.md`
 
 **Done when:** the evals pass, and this repository's `GLOSSARY.md` follows the standard and has passed human review.
 

@@ -73,6 +73,7 @@ The hook is off on a branch that does not have `.claude/settings.json`, such as 
 | `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
 | `tests/` | Tests for the scripts |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
+| `GLOSSARY.md` | What the words in this repository mean |
 | `CLAUDE.md` | Rules for AI agents that work on this repository |
 
 ## Background

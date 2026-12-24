@@ -8,6 +8,8 @@ Wongchon is a Claude Code plugin that gives every project the same AI-native sof
 
 These rules apply to work on this repository. They are not shipped to adopters.
 
+@GLOSSARY.md
+
 ## How to work
 
 1. **Research, do not rely on memory.** For external facts that can change, such as tool behavior, documentation, and industry practice, send a subagent to read the sources, official ones first. Do this even to confirm something you believe you know. End the reply with links to the sources. Say what was not found or only partly read. Skip this when the answer is in the repository.
