@@ -25,6 +25,7 @@ Keep it short without leaving out anything important:
 - Write at most three sentences under Why, and one point per bullet elsewhere.
 - Write what the diff cannot show. Do not list files or commits.
 - Link to logs, issues, and ADRs instead of copying them.
+- Link to a file at a pushed commit, and shorten the commit ID with `git rev-parse --short HEAD`, as in `https://github.com/acme/shop/blob/a1b2c3d/docs/adrs/0002-store-orders-in-postgresql.md`. Some tools break links with the full ID.
 
 Under each heading:
 
