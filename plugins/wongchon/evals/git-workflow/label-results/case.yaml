@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: label-results
+description: Every point of the verification in a pull request starts with its result, and the ones that need attention come first.
+tags: [git-workflow]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]
