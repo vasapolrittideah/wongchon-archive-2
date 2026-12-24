@@ -11,8 +11,8 @@ claude plugin eval . --scaffold --allow-tools Bash Write Edit --concurrency 6 --
 ```
 
 - Every case must score 1.0. The command exits with 1 if any case scores lower.
-- Each case runs three times with the plugin and three times without it. Every run is a paid model call. A full run of the twenty-four cases costs about $12 at list price. Add `--tag <skill>` to run the cases of one skill.
-- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All twenty-four cases then cost about $0.55. Add `--case <name>` to run only one.
+- Each case runs three times with the plugin and three times without it. Every run is a paid model call. A full run of the twenty-nine cases costs about $16 at list price. Add `--tag <skill>` to run the cases of one skill.
+- While working on a change, add `--model claude-haiku-5-5 --ablation none`. All twenty-nine cases then cost about $0.75. Add `--case <name>` to run only one.
 - Before opening the pull request, run the full command on the default model. Report the result and the model.
 - On Linux, install `bubblewrap` and `socat` first.
 - In a Claude Code cloud session, set `TMPDIR` to an existing folder outside `/tmp`, such as `TMPDIR=/home/user/evals-tmp`. Otherwise Bash cannot write any file in the workspace, and the `setup-project` cases fail.
