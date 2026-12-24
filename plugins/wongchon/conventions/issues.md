@@ -83,7 +83,7 @@ GitHub drops the type and the labels without an error when the author is not all
 
 Do not use labels for what GitHub already has a field for, such as the type.
 
-A project can list more labels in its `CLAUDE.md`. Use only labels that exist. Never create one. Propose it to the person you work for instead.
+A project can list more labels in its `CLAUDE.md`. Use only labels that exist. Never create one. Propose it to the person you work for instead. The one exception is `/wongchon:setup-project`, which creates `needs-decision` after the person has agreed.
 
 ## After it is created
 

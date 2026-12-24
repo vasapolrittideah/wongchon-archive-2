@@ -38,5 +38,7 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0032](0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
+- [ADR-0035](0035-name-the-init-command-setup-project.md): Name the init command `setup-project`
+- [ADR-0036](0036-keep-wongchons-files-in-one-folder.md): Keep Wongchon's files in `.wongchon/`
 - [ADR-0037](0037-start-verification-points-with-the-result.md): Start every point of Verification with its result
 - [ADR-0038](0038-use-forge-checks-and-roadmap-as-scopes.md): Use `forge`, `checks`, and `roadmap` as the commit scopes
