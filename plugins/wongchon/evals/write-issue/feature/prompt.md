@@ -1,0 +1,1 @@
+Customers keep calling our support team to cancel an order they just placed. File an issue to let them cancel it themselves until it ships. We are leaving refunds alone this time. There is no access to GitHub in this session, so write the issue to issue.md in the current folder, with the title on the first line and the description below it. I will paste it in.

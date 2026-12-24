@@ -1,0 +1,1 @@
+Some customers say that their order history is empty even though they have orders. File an issue for it. There is no access to GitHub in this session, so write the issue to issue.md in the current folder, with the title on the first line and the description below it. I will paste it in.

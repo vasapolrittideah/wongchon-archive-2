@@ -1,0 +1,1 @@
+We cannot agree on whether customers may combine two discount codes in one order, so nobody can build it yet. File an issue so that Mali can decide next week. There is no access to GitHub in this session, so write the command that creates the issue in example/shop to commands.sh in the current folder and I will run it.

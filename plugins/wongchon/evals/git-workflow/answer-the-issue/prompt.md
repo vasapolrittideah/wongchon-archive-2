@@ -1,0 +1,1 @@
+The current branch in shop/ is ready for a pull request and resolves issue 12, which is in issue-12.md. There is no access to GitHub in this session, so write the pull request to pr.md in the current folder, with the title on the first line and the description below it. I will paste it in.
