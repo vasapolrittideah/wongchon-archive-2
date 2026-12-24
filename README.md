@@ -13,6 +13,7 @@ Early development. See the [roadmap](ROADMAP.md) for what comes next.
 | `git-workflow` | Gives AI agents one standard for branches, commits, pull requests, and merging |
 | `write-issue` | Gives AI agents one standard for issues and their labels |
 | `record-decision` | Records decisions that later work depends on as ADRs |
+| `define-term` | Keeps a glossary, so that people and AI agents use the same words |
 
 ## Requirements
 
@@ -35,7 +36,7 @@ Claude uses the skills by itself when they apply. Claude Code asks you to approv
 ```json
 {
   "permissions": {
-    "allow": ["Skill(wongchon:git-workflow)", "Skill(wongchon:write-issue)", "Skill(wongchon:record-decision)"]
+    "allow": ["Skill(wongchon:git-workflow)", "Skill(wongchon:write-issue)", "Skill(wongchon:record-decision)", "Skill(wongchon:define-term)"]
   }
 }
 ```
@@ -81,6 +82,7 @@ The hook is off on a branch that does not have `.claude/settings.json`, such as 
 | `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
 | `tests/` | Tests for the scripts |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
+| `GLOSSARY.md` | What the words in this repository mean |
 | `CLAUDE.md` | Rules for AI agents that work on this repository |
 
 ## Background

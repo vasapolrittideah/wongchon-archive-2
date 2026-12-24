@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: first-term
+description: A word that a person has defined is added to a new glossary, and the project loads it.
+tags: [define-term]
+context:
+  scaffold_script: fixture.sh
+execution:
+  max_turns: 25
+  allowed_tools: [Read, Glob, Grep, Skill]

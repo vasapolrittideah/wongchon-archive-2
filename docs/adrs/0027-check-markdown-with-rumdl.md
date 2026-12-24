@@ -1,4 +1,4 @@
-# ADR-0026: Check and format Markdown with rumdl
+# ADR-0027: Check and format Markdown with rumdl
 
 Status: Accepted
 
