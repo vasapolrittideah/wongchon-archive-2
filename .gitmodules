@@ -1,0 +1,3 @@
+[submodule "trials/wongchon-trial"]
+	path = trials/wongchon-trial
+	url = https://github.com/vasapolrittideah/wongchon-trial.git

@@ -1,5 +1,7 @@
 # Rules: https://rumdl.dev/rules/
 [global]
+# Files in the trial repositories may break the rules on purpose.
+exclude = ["trials/"]
 disable = [
   "MD013", # Paragraphs are one long line each.
   "MD041", # Issue templates and eval files do not start with a heading.
