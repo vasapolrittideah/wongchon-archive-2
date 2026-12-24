@@ -22,6 +22,7 @@ Skills link to a file as `${CLAUDE_PLUGIN_ROOT}/conventions/<file>.md` and decla
 ## Consequences
 
 - Claude Code does not load the folder by itself, so every file needs a skill that links to it.
+
 - Reading a convention needs permission. We installed a test plugin from a Git source with Claude Code 2.1.357 on Linux and ran each case twice in non-interactive mode:
 
   | File location | `allowed-tools` in the skill | Result |
