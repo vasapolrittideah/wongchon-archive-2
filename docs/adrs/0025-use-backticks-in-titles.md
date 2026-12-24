@@ -1,4 +1,4 @@
-# ADR-0025: Put code in titles in backticks
+# ADR-0025: Use backticks for code, paths, and commands in titles
 
 Status: Accepted
 
@@ -13,6 +13,8 @@ Not recorded. The project owner stated the rule directly.
 ## Decision
 
 Put code, file names, paths, commands, and similar text in backticks in the titles of issues, pull requests, and commits. Backticks do not count toward the 72 characters.
+
+This is for text that has to be typed exactly as it is, such as `find_users()` or `git push`. Names of products and ordinary words, such as GitHub or hook, stay as they are.
 
 ## Consequences
 

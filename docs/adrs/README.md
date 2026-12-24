@@ -28,4 +28,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0022](0022-use-issue-types-and-one-label.md): Use issue types and one label
 - [ADR-0023](0023-list-only-the-scopes-that-recur.md): List only the scopes that recur
 - [ADR-0024](0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
-- [ADR-0025](0025-put-code-in-titles-in-backticks.md): Put code in titles in backticks
+- [ADR-0025](0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
