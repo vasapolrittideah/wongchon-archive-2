@@ -1,6 +1,6 @@
 # ADR-0023: List only the scopes that recur
 
-Status: Accepted
+Status: Superseded by [ADR-0038](0038-use-forge-checks-and-roadmap-as-scopes.md)
 
 ## Context
 

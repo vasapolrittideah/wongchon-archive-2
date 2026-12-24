@@ -29,7 +29,6 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0020](docs/adrs/0020-write-the-scripts-in-python.md): Write the scripts in Python
 - [ADR-0021](docs/adrs/0021-write-issues-in-two-formats.md): Write issues in two formats
 - [ADR-0022](docs/adrs/0022-use-issue-types-and-one-label.md): Use issue types and one label
-- [ADR-0023](docs/adrs/0023-list-only-the-scopes-that-recur.md): List only the commit scopes that recur in this repository
 - [ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - [ADR-0025](docs/adrs/0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
 - [ADR-0026](docs/adrs/0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
@@ -42,6 +41,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
 - [ADR-0037](docs/adrs/0037-start-verification-points-with-the-result.md): Start every point of Verification with its result
+- [ADR-0038](docs/adrs/0038-use-forge-checks-and-roadmap-as-scopes.md): Use `forge`, `checks`, and `roadmap` as the commit scopes
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
