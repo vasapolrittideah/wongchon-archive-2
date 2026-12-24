@@ -27,4 +27,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0021](0021-write-issues-in-two-formats.md): Write issues in two formats
 - [ADR-0022](0022-use-issue-types-and-one-label.md): Use issue types and one label
 - [ADR-0023](0023-list-only-the-scopes-that-recur.md): List only the scopes that recur
-- [ADR-0024](0024-put-code-in-titles-in-backticks.md): Put code in titles in backticks
+- [ADR-0025](0025-put-code-in-titles-in-backticks.md): Put code in titles in backticks

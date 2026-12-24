@@ -1,4 +1,4 @@
-# ADR-0024: Put code in titles in backticks
+# ADR-0025: Put code in titles in backticks
 
 Status: Accepted
 

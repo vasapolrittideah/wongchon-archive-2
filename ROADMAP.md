@@ -30,7 +30,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0021](docs/adrs/0021-write-issues-in-two-formats.md): Write issues in two formats
 - [ADR-0022](docs/adrs/0022-use-issue-types-and-one-label.md): Use issue types and one label
 - [ADR-0023](docs/adrs/0023-list-only-the-scopes-that-recur.md): List only the commit scopes that recur in this repository
-- [ADR-0024](docs/adrs/0024-put-code-in-titles-in-backticks.md): Put code in titles in backticks
+- [ADR-0025](docs/adrs/0025-put-code-in-titles-in-backticks.md): Put code in titles in backticks
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
