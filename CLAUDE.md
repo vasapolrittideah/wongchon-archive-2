@@ -30,6 +30,11 @@ Write everything in the repository in English, including commits and pull reques
 
 Before naming a branch, committing, or opening a pull request, follow the `git-workflow` skill.
 
+The project owner gives these permissions for every session. Do not ask for them again:
+
+- Push to branches named `feat/...`, `fix/...`, and `chore/...`, also when the environment assigned another branch, such as `claude/...`.
+- Watch every pull request you open until it is merged or closed.
+
 ## Commit scopes
 
 - `git`: the rules for branches, commits, pull requests, and merging
