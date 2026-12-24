@@ -53,8 +53,15 @@ List only what has to change. If you cannot read the settings, say so, and list 
 ## After the answers
 
 - Change only what the person agreed to, and commit it on the same branch.
+- Change `.claude/settings.json` with the Edit or Write tool, not with a command, so that the person sees the difference before it is saved.
 - Write the language, the command for the tests, and the commit scopes in `CLAUDE.md`. For the scopes, use the format in `${CLAUDE_PLUGIN_ROOT}/conventions/commits.md`.
 - Create the label with `gh api repos/<owner>/<repo>/labels -f name=needs-decision -f color=D93F0B -f description="Waits for a person to decide"`. If that is blocked, give the person the name to create it on GitHub.
 - When you open the pull request, follow the `git-workflow` skill, and tell the person two things in chat:
-  - Everyone who works on the project has to install the plugin once in their own copy, with the commands in Wongchon's README.
+  - Everyone who works on the project has to install the plugin once in their own copy, with these two commands:
+
+    ```bash
+    claude plugin marketplace add vasapolrittideah/wongchon --scope project
+    claude plugin install wongchon@wongchon --scope project
+    ```
+
   - Claude Code cloud sessions run the hook, but have the skills only when the plugin is added to the person's claude.ai account.

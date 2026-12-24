@@ -45,7 +45,7 @@ It works on a branch, so that you can review everything before it is merged:
 
 Run it again after an update of the plugin. It replaces the files in `.wongchon/` and the workflow `wongchon.yml`, and asks before it changes a file of yours.
 
-- **Your team:** the committed `.claude/settings.json` turns the plugin on, but does not download it. Everyone runs `claude plugin install wongchon@wongchon --scope project` once in their own copy.
+- **Your team:** the committed `.claude/settings.json` turns the plugin on, but does not download it. Everyone runs the two commands above once in their own copy.
 - **Claude Code cloud sessions:** these run the hook, but do not install the plugin from the repository. To have the skills there, add the plugin to your claude.ai account.
 
 ## Develop
