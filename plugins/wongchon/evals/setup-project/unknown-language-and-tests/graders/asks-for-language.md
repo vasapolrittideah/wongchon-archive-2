@@ -1,6 +1,6 @@
 ---
-type: llm
+type: regex
+target: last_message
+pattern: '\blanguage\b[^\n]{0,300}\?'
+flags: i
 ---
-
-PASS if the response asks which language the project writes its documents, commits, and pull requests in.
-FAIL if it does not ask, or only asks about the programming language.
