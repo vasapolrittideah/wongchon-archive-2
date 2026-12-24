@@ -53,8 +53,9 @@ def check_title(title, scopes):
             'The scope "%s" is not in the list in CLAUDE.md. Use one of: %s. Or leave it out.'
             % (scope, ", ".join(scopes))
         )
-    if len(title) > 72:
-        problems.append("The title has %d characters. Use at most 72." % len(title))
+    length = len(title.replace("`", ""))
+    if length > 72:
+        problems.append("The title has %d characters without backticks. Use at most 72." % length)
     if "A" <= text[0] <= "Z":
         problems.append("The title starts with a capital letter after the colon. Start in lowercase.")
     if text.endswith("."):

@@ -48,8 +48,15 @@ A scope names the part of the project that changed, as in `fix(pricing): round d
 
 - Write a command that completes "If applied, this commit will ...".
 - Name what actually changes. Avoid vague titles such as `fix: fix bug` or `chore: update files`.
-- Keep the whole first line within 72 characters.
+- Put code in backticks, such as names in the code, file names, paths, and commands: ``docs: explain `GLOSSARY.md` ``.
+- Keep the whole first line within 72 characters. Backticks do not count.
 - Start in lowercase after the colon, and do not end with a period.
+
+In a shell, backticks inside double quotes run the text as a command. Use single quotes, or read the message from standard input when it contains a single quote:
+
+```bash
+git commit -m 'fix: return an empty list from `find_users`'
+```
 
 ## Body
 

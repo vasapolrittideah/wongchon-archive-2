@@ -14,7 +14,8 @@ A reader should understand the title without opening the issue. Say what and whe
 | A bug | What goes wrong, not how to fix it | `Reports page shows yesterday's totals after a refresh` |
 
 - Avoid titles that are too short or too vague to act on, such as `Export`, `Reports bug`, or `Improve the checkout`.
-- Keep it within 72 characters.
+- Put code in backticks, such as names in the code, file names, paths, and commands: ``Explain `GLOSSARY.md` in the README``.
+- Keep it within 72 characters. Backticks do not count.
 - Do not add a prefix such as `feat:` or `[Bug]`. The type of the issue says that.
 
 ## Description
@@ -67,6 +68,8 @@ Use the API instead when `gh issue create --help` does not list `--type`, or whe
 ```bash
 gh api repos/<owner>/<repo>/issues -f title="<title>" -F body=@<file> -f type=Bug
 ```
+
+Put a title that contains backticks in single quotes. Inside double quotes, the shell runs the text between them as a command.
 
 To add a label, use `--label needs-decision` with the first command, or `-f "labels[]=needs-decision"` with the second.
 

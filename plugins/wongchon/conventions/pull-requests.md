@@ -2,7 +2,7 @@
 
 ## Title
 
-The title becomes the only text of the commit on `main`, so it follows the commit format in `commits.md`, including the 72-character limit. Mark a breaking change with `!`.
+The title becomes the only text of the commit on `main`, so it follows the commit format in `commits.md`, including the 72-character limit and the backticks around code. Mark a breaking change with `!`.
 
 Name what the pull request actually changes. `feat: add CSV export to the reports page` is useful. `feat: improve reports` is not.
 

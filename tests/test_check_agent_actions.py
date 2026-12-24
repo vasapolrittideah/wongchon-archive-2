@@ -208,6 +208,8 @@ class CheckAgentActionsTest(unittest.TestCase):
             "git commit -F good.txt",
             'git commit -m "$MESSAGE"',
             "git commit --amend --no-edit",
+            "git commit -m 'fix: `%s`'" % ("a" * 67),
+            'git commit -m "fix: \\`%s\\`"' % ("a" * 67),
             "git commit --fixup abc",
             'git commit -m "fix: แก้การคำนวณส่วนลดให้เป็นเปอร์เซ็นต์เสมอเมื่อมีคูปอง"',
         )
