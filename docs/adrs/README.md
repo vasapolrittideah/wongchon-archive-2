@@ -37,4 +37,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0031](0031-use-mit-and-mit-0.md): Use MIT, and MIT-0 for the files that init copies
 - [ADR-0032](0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
-- [ADR-0034](0034-use-mit-0-for-copied-files.md): Use MIT-0 for the files that init copies
+- [ADR-0034](0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own

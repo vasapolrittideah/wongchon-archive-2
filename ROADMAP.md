@@ -40,7 +40,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md): Use MIT, and MIT-0 for the files that init copies
 - [ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
-- [ADR-0034](docs/adrs/0034-use-mit-0-for-copied-files.md): Use MIT-0 for the files that init copies
+- [ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -151,9 +151,10 @@ Work:
   - Ask for the project's language and how to run the tests, only when it cannot find them
   - Check the merge settings and the ruleset, and tell the adopter what to change
 - [ ] Make it safe to run the init command again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md))
-- [ ] Put the files that the init command copies under MIT-0 ([ADR-0034](docs/adrs/0034-use-mit-0-for-copied-files.md))
-- [ ] Choose whether to ship the agent behavior rules to adopters
-- [ ] Trial the installation in at least one other project
+- [ ] Put the templates, the workflow, and the rules that the init command copies under MIT-0, as the scripts already are ([ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md))
+- [x] Choose whether to ship the agent behavior rules to adopters
+- [ ] Write an eval for each of the four rules, then ship the ones that make a difference in `.claude/rules/wongchon.md` ([ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md))
+- [ ] Trial the installation in at least one other project, and check that cloud sessions load `.claude/rules/wongchon.md`
 
 **Done when:** another project can install Wongchon and follow the standards without editing Wongchon's own files.
 
