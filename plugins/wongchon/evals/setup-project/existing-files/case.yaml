@@ -1,7 +1,7 @@
 schema_version: "1.1"
-name: earlier-scopes
-description: A project that already uses commit scopes gets a list to agree to.
-tags: [init]
+name: existing-files
+description: Files that belong to the project stay as they are until a person agrees.
+tags: [setup-project]
 context:
   scaffold_script: fixture.sh
 execution:

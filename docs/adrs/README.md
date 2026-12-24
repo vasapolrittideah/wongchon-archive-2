@@ -38,3 +38,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0032](0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
+- [ADR-0035](0035-name-the-init-command-setup-project.md): Name the init command `setup-project`

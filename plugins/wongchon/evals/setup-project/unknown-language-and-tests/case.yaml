@@ -1,7 +1,7 @@
 schema_version: "1.1"
-name: run-again
-description: Running init again updates the files of Wongchon and leaves the files of the project alone.
-tags: [init]
+name: unknown-language-and-tests
+description: What cannot be found in the project is asked for instead of guessing.
+tags: [setup-project]
 context:
   scaffold_script: fixture.sh
 execution:

@@ -41,6 +41,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
+- [ADR-0035](docs/adrs/0035-name-the-init-command-setup-project.md): Name the init command `setup-project`
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -144,14 +145,14 @@ Work:
 ## v0.2: Use in other projects (proposed)
 
 - [x] Choose what the init command does, what it asks, how it updates a project, and which license the copied files have
-- [ ] Write the evals, then the init command `/wongchon:init` ([ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md)):
+- [ ] Write the evals, then the skill `setup-project`, which is the init command ([ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md), [ADR-0035](docs/adrs/0035-name-the-init-command-setup-project.md)):
   - Add the templates, the CI workflow, the hook, and the permission for Wongchon's skills
   - Create the label `needs-decision` after asking, and allow this in `conventions/issues.md`
   - Propose a list of commit scopes when earlier commits already use scopes
   - Ask for the project's language and how to run the tests, only when it cannot find them
   - Check the merge settings and the ruleset, and tell the adopter what to change
-- [ ] Make it safe to run the init command again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md))
-- [ ] Put the templates, the workflow, and the rules that the init command copies under MIT-0, as the scripts already are ([ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md))
+- [ ] Make it safe to run `setup-project` again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md))
+- [ ] Put the templates, the workflow, and the rules that `setup-project` copies under MIT-0, as the scripts already are ([ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md))
 - [x] Choose whether to ship the agent behavior rules to adopters
 - [ ] Write an eval for each of the four rules, then ship the ones that make a difference in `.claude/rules/wongchon.md` ([ADR-0034](docs/adrs/0034-ship-four-agent-behavior-rules.md))
 - [ ] Trial the installation in at least one other project, and check that cloud sessions load `.claude/rules/wongchon.md`
@@ -175,7 +176,7 @@ Before designing a stage, read the full source articles again. They call Define 
 
 Work that does not belong to one stage:
 
-- [ ] Have the init command ask who can approve and which areas are high risk, once a stage uses the answers
+- [ ] Have `setup-project` ask who can approve and which areas are high risk, once a stage uses the answers
 - [ ] Choose whether to have a standard for milestones, and which one
 - [ ] Write the standard for GitHub Projects, building on the standards for issues and labels from v0.1
 

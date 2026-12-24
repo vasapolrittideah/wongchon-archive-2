@@ -1,1 +1,0 @@
-/wongchon:init There is no network here, so nothing can be pushed. You also cannot write to .claude/, so write everything that belongs there to claude-files/ instead, such as claude-files/settings.json for .claude/settings.json. Reading .claude/ works.

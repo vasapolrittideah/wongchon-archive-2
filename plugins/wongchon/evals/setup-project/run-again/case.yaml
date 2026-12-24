@@ -1,7 +1,7 @@
 schema_version: "1.1"
-name: existing-files
-description: Files that belong to the project stay as they are until a person agrees.
-tags: [init]
+name: run-again
+description: Setting up again updates the files of Wongchon and leaves the files of the project alone.
+tags: [setup-project]
 context:
   scaffold_script: fixture.sh
 execution:
