@@ -81,9 +81,16 @@ The hook is off on a branch that does not have `.claude/settings.json`, such as 
 | `plugins/wongchon/conventions/` | The standards |
 | `plugins/wongchon/scripts/` | The hook and the checks for the rules that a script can check |
 | `tests/` | Tests for the scripts |
+| `trials/` | Repositories for trying out Wongchon, as Git submodules. Each one shows the commit of the last finished trial |
 | `docs/adrs/` | Decisions about Wongchon and the reasons for them |
 | `GLOSSARY.md` | What the words in this repository mean |
 | `CLAUDE.md` | Rules for AI agents that work on this repository |
+
+Run a trial in a separate clone, not in `trials/`. Claude Code also loads the `CLAUDE.md` of the folders above, so an agent there would follow the rules of this repository:
+
+```bash
+git clone https://github.com/vasapolrittideah/wongchon-trial.git ../wongchon-trial
+```
 
 ## Background
 
