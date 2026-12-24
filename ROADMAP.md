@@ -35,6 +35,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0026](docs/adrs/0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
 - [ADR-0027](docs/adrs/0027-check-markdown-with-rumdl.md): Check and format Markdown with rumdl
 - [ADR-0028](docs/adrs/0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
+- [ADR-0029](docs/adrs/0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
