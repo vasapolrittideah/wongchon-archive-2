@@ -37,6 +37,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0028](docs/adrs/0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](docs/adrs/0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](docs/adrs/0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
+- [ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md): Use MIT, and MIT-0 for the files that init copies
 - [ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
 - [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](docs/adrs/0034-use-mit-0-for-copied-files.md): Use MIT-0 for the files that init copies
@@ -179,9 +180,7 @@ Work that does not belong to one stage:
 
 ## Open decisions
 
-| Decision | Needed before |
-|---|---|
-| Which license to use. The repository is public but has none | v0.2 |
+None.
 
 ## Out of scope for now
 
