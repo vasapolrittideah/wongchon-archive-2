@@ -12,6 +12,7 @@ Conventions describe what correct work looks like, such as the format of a commi
 | `merging.md` | How changes reach `main` | `git-workflow` | In use |
 | `issues.md` | Issues, their types, and their labels | `write-issue` | In use |
 | `adrs.md` | Architecture Decision Records | `record-decision` | In use |
+| `glossary.md` | The words a project uses and what they mean | `define-term` | In use |
 
 ## Adding a convention
 

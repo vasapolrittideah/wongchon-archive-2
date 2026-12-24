@@ -32,6 +32,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0023](docs/adrs/0023-list-only-the-scopes-that-recur.md): List only the commit scopes that recur in this repository
 - [ADR-0024](docs/adrs/0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - [ADR-0025](docs/adrs/0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
+- [ADR-0026](docs/adrs/0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -125,9 +126,9 @@ The project owner has chosen:
 
 Work:
 
-- [ ] Record these choices as an ADR when work on this step starts
-- [ ] Write `conventions/glossary.md`
-- [ ] Write the evals, then add the convention to an existing skill or to a new one
+- [x] Record these choices as an ADR when work on this step starts
+- [x] Write `conventions/glossary.md`
+- [x] Write the evals, then add the convention to an existing skill or to a new one
 - [ ] Add `GLOSSARY.md` to this repository and load it in `CLAUDE.md`
 
 **Done when:** the evals pass, and this repository's `GLOSSARY.md` follows the standard and has passed human review.
