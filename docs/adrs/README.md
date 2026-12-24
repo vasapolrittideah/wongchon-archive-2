@@ -30,4 +30,5 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0024](0024-name-the-stages-define-and-verify.md): Name the first and fourth stages Define and Verify
 - [ADR-0025](0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
 - [ADR-0026](0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
+- [ADR-0027](0027-check-markdown-with-rumdl.md): Check and format Markdown with rumdl
 - [ADR-0028](0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository

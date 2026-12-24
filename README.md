@@ -62,6 +62,15 @@ Test the scripts after a change:
 python3 -m unittest discover -s tests
 ```
 
+Check the Markdown files after a change, and fix what can be fixed automatically. This needs [uv](https://docs.astral.sh/uv/):
+
+```bash
+uvx rumdl@0.4.4 check .
+uvx rumdl@0.4.4 fmt .
+```
+
+Read the diff after `fmt`, because a fix can change how a file renders. CI runs only `check`. The rules are in `.rumdl.toml`.
+
 A hook in `.claude/settings.json` stops AI agents from merging, pushing to `main`, and writing commit titles that break the format. It runs the script from `origin/main`, so a change to the script takes effect once it is merged and fetched. If a merged mistake blocks other work, a human can remove the hook from that file until it is fixed.
 
 The hook is off on a branch that does not have `.claude/settings.json`, such as one created before the hook was added. If that branch has no `.claude/` folder at all, the hook stays off after switching back, until a new session starts.

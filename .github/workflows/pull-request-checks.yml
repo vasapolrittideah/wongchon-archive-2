@@ -33,3 +33,16 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests
+
+  markdown:
+    name: Markdown
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: rvben/rumdl@fd5cb6dbca46cf91637c55567dbda6bfcdc20b06 # v0.4.4
+        with:
+          # Without this, the action installs the latest version. Keep it the same as in README.md.
+          version: "0.4.4"
