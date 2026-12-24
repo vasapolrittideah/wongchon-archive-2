@@ -94,4 +94,9 @@ Wongchon builds on two articles from Anthropic:
 
 ## License
 
-[MIT](LICENSE)
+| Files | License |
+|---|---|
+| `plugins/wongchon/scripts/` | [MIT-0](plugins/wongchon/scripts/LICENSE) |
+| Everything else | [MIT](LICENSE) |
+
+The scripts are meant to be copied into the repositories of adopters. MIT-0 is MIT without the condition to keep the copyright notice and the license text.

@@ -37,7 +37,7 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0028](docs/adrs/0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](docs/adrs/0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](docs/adrs/0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
-- [ADR-0031](docs/adrs/0031-use-the-mit-license.md): Use the MIT License
+- [ADR-0031](docs/adrs/0031-use-mit-and-mit-0.md): Use MIT, and MIT-0 for the files that init copies
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview

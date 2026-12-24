@@ -34,4 +34,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0028](0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
-- [ADR-0031](0031-use-the-mit-license.md): Use the MIT License
+- [ADR-0031](0031-use-mit-and-mit-0.md): Use MIT, and MIT-0 for the files that init copies
