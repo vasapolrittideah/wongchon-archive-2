@@ -34,3 +34,6 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0028](0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
+- [ADR-0032](0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
+- [ADR-0033](0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
+- [ADR-0034](0034-use-mit-0-for-copied-files.md): Use MIT-0 for the files that init copies

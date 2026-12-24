@@ -37,6 +37,9 @@ This document says what will be built, in what order, and when each step counts 
 - [ADR-0028](docs/adrs/0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](docs/adrs/0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](docs/adrs/0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
+- [ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md): Let the init command change files and report GitHub settings
+- [ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
+- [ADR-0034](docs/adrs/0034-use-mit-0-for-copied-files.md): Use MIT-0 for the files that init copies
 - Wongchon is developed with Wongchon (dogfooding).
 
 ## Overview
@@ -139,15 +142,15 @@ Work:
 
 ## v0.2: Use in other projects (proposed)
 
-- [ ] An init command that adds the files that must live in the adopter's repository, such as the pull request template and CI
-- [ ] Have the init command add the permission for Wongchon's skills to the project's `.claude/settings.json`, so that adopters do not have to edit it themselves
-- [ ] Have the init command turn on the hook that blocks merging, in the project's `.claude/settings.json`. The plugin does not turn it on by itself ([ADR-0019](docs/adrs/0019-affect-only-projects-that-use-wongchon.md))
-- [ ] Ask only for what Wongchon cannot decide: who can approve, which areas are high risk, and how to run the tests
-- [ ] Check the repository's merge settings and tell the adopter what to change. The init command cannot rely on changing them itself, because Claude Code cloud sessions block writes to repository settings
-- [ ] Choose which of these the init command also sets up, because the standards from v0.1 depend on them:
-  - The labels, which are kept on GitHub and not in files
-  - `GLOSSARY.md`, and the line in `CLAUDE.md` that loads it
-  - The list of commit scopes in `CLAUDE.md`, if the project wants to use scopes
+- [x] Choose what the init command does, what it asks, how it updates a project, and which license the copied files have
+- [ ] Write the evals, then the init command `/wongchon:init` ([ADR-0032](docs/adrs/0032-limit-what-the-init-command-does.md)):
+  - Add the templates, the CI workflow, the hook, and the permission for Wongchon's skills
+  - Create the label `needs-decision` after asking, and allow this in `conventions/issues.md`
+  - Propose a list of commit scopes when earlier commits already use scopes
+  - Ask for the project's language and how to run the tests, only when it cannot find them
+  - Check the merge settings and the ruleset, and tell the adopter what to change
+- [ ] Make it safe to run the init command again, to update a project ([ADR-0033](docs/adrs/0033-copy-the-scripts-into-each-project.md))
+- [ ] Put the files that the init command copies under MIT-0 ([ADR-0034](docs/adrs/0034-use-mit-0-for-copied-files.md))
 - [ ] Choose whether to ship the agent behavior rules to adopters
 - [ ] Trial the installation in at least one other project
 
@@ -170,6 +173,7 @@ Before designing a stage, read the full source articles again. They call Define 
 
 Work that does not belong to one stage:
 
+- [ ] Have the init command ask who can approve and which areas are high risk, once a stage uses the answers
 - [ ] Choose whether to have a standard for milestones, and which one
 - [ ] Write the standard for GitHub Projects, building on the standards for issues and labels from v0.1
 
