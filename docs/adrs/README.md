@@ -31,5 +31,6 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0025](0025-use-backticks-in-titles.md): Use backticks for code, paths, and commands in titles
 - [ADR-0026](0026-keep-a-glossary-of-confusing-words.md): Keep a glossary of confusing words
 - [ADR-0027](0027-check-markdown-with-rumdl.md): Check and format Markdown with rumdl
+- [ADR-0028](0028-develop-with-the-skills-in-this-repository.md): Develop with the skills in this repository
 - [ADR-0029](0029-check-the-numbers-of-adrs-in-ci.md): Check the numbers of ADRs in CI
 - [ADR-0030](0030-require-branches-to-be-up-to-date.md): Require branches to be up to date before merging
