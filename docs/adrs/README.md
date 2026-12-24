@@ -39,3 +39,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0033](0033-copy-the-scripts-into-each-project.md): Copy the scripts into each project and update them with init
 - [ADR-0034](0034-ship-four-agent-behavior-rules.md): Ship four agent behavior rules in a file of their own
 - [ADR-0037](0037-start-verification-points-with-the-result.md): Start every point of Verification with its result
+- [ADR-0038](0038-use-forge-checks-and-roadmap-as-scopes.md): Use `forge`, `checks`, and `roadmap` as the commit scopes
