@@ -42,3 +42,4 @@ The decisions behind Wongchon and the reasons for them. The rules for writing on
 - [ADR-0036](0036-keep-wongchons-files-in-one-folder.md): Keep Wongchon's files in `.wongchon/`
 - [ADR-0037](0037-start-verification-points-with-the-result.md): Start every point of Verification with its result
 - [ADR-0038](0038-use-forge-checks-and-roadmap-as-scopes.md): Use `forge`, `checks`, and `roadmap` as the commit scopes
+- [ADR-0039](0039-require-wongchons-pull-request-headings.md): Require Wongchon's headings in an existing pull request template
