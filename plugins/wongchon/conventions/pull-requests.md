@@ -30,8 +30,11 @@ Keep it short without leaving out anything important:
 Under each heading:
 
 - **Why:** put issue links at the end, each on its own line after a blank line. Use `Closes: #12` for an issue this pull request resolves, and `Refs: #12` for one that is only related.
-- **Verification:** give what was run and the result, and say plainly what was not tested. Do not use emoji or checkboxes.
-- **Verification of an issue:** if the pull request resolves an issue, read the issue and write one bullet for each point under its `Done when`. Include the points that What changed already mentions, such as `The old setting is gone: confirmed in the diff`. For a bug, say whether its steps now give the expected result.
+- **Verification:** start every bullet with its result in bold, and put the bullets in this order. Keep the three labels in English. Do not use emoji or checkboxes.
+  1. `**Failed:**` for what was checked and does not work. Say what fails and why.
+  2. `**Not tested:**` for what was not checked. Say why.
+  3. `**Passed:**` for what was checked and works. Say what was run and the result.
+- **Verification of an issue:** if the pull request resolves an issue, read the issue and write one bullet for each point under its `Done when`. Include the points that What changed already mentions, such as `**Passed:** the old setting is gone, confirmed in the diff`. For a bug, say whether its steps now give the expected result.
 - **Review focus:** write statements, not questions. The reviewer reads this section and does not have to answer it.
 
 Do not include links to AI chat sessions. Some tools add them, so check the description after opening the pull request.
@@ -70,8 +73,8 @@ Closes: #12
 
 ## Verification
 
-- 14 valid and invalid titles gave the expected result
-- Not tested on Windows
+- **Not tested:** Windows, because no Windows machine was available
+- **Passed:** 14 valid and invalid titles gave the expected result
 
 ## Review focus
 
